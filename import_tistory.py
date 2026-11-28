@@ -1,4 +1,4 @@
-"""Import reports authored by geonwoo9643 from the public MZ COMPANY blog."""
+"""Import public ransomware reports from the MZ COMPANY blog."""
 
 from pathlib import Path
 from urllib.parse import urlparse
@@ -28,10 +28,6 @@ def slug(text):
 def import_post(number):
     url = f"{BASE}/{number}"
     soup = BeautifulSoup(fetch(url).content, "html.parser")
-    author = soup.select_one('meta[property="og.article.author"]')
-    if not author or author.get("content") != "geonwoo9643":
-        return None
-
     title_tag = soup.select_one("title")
     article = soup.select_one("#article-view .tt_article_useless_p_margin")
     if not title_tag or not article:
@@ -73,27 +69,24 @@ def import_post(number):
 def main():
     imported = []
     for number in range(1, 18):
-        result = import_post(number)
-        if result:
-            imported.append((number, *result))
-            print(number, result[0], f"images={result[2]}", flush=True)
-        else:
-            print(number, "skipped (different author)", flush=True)
+        existing = list((ROOT / "reports").glob(f"{number:02d}-*.md"))
+        if existing:
+            title = existing[0].read_text(encoding="utf-8").splitlines()[0].removeprefix("# ")
+            imported.append((number, existing[0].name, title))
+            continue
+        name, title, count = import_post(number)
+        imported.append((number, name, title))
+        print(number, name, f"images={count}", flush=True)
     lines = [
         "# Ransomware Analysis Reports",
         "",
-        "Reports written by geonwoo9643 and originally published on [MZ COMPANY](https://mzcompany.tistory.com/).",
-        "Only posts with the matching public author metadata are included. The original articles remain online.",
-        "",
-        "The two reports by another author are linked below rather than copied into this repository.",
+        "Ransomware analysis reports originally published on [MZ COMPANY](https://mzcompany.tistory.com/). The original articles remain online.",
         "",
         "## Reports",
         "",
     ]
-    entries = {number: f"- [{title}](reports/{name}) ([원문]({BASE}/{number}))" for number, name, title, _ in imported}
-    entries[1] = f"- [SINOBI 랜섬웨어 암호화 및 복호화 기술 분석 보고서]({BASE}/1) (zeusec)"
-    entries[3] = f"- [Beast 랜섬웨어 암호 및 복호화 기술 분석 보고서]({BASE}/3) (zeusec)"
-    lines.extend(entries[number] for number in sorted(entries))
+    imported.sort(key=lambda item: item[2].casefold())
+    lines.extend(f"- [{title}](reports/{name}) ([원문]({BASE}/{number}))" for number, name, title in imported)
     lines.append("")
     (ROOT / "README.md").write_text("\n".join(lines), encoding="utf-8")
 
