@@ -90,59 +90,59 @@ Lynx는 대규모 엔터프라이즈 환경을 타겟팅하므로, 효율적인 
 
 - 랜덤 키 생성 (32바이트)
 
-![Lynx 랜섬웨어 분석 보고서 image 1](../assets/10/image-001.png)
-![Lynx 랜섬웨어 분석 보고서 image 2](../assets/10/image-002.png)
+![Lynx 랜섬웨어 분석 보고서 image 1](../assets/lynx/image-001.png)
+![Lynx 랜섬웨어 분석 보고서 image 2](../assets/lynx/image-002.png)
 
 - Curve25519 키 클램핑
 
-![Lynx 랜섬웨어 분석 보고서 image 3](../assets/10/image-003.png)
+![Lynx 랜섬웨어 분석 보고서 image 3](../assets/lynx/image-003.png)
 
 - ECDH 키 교환 (공유 비밀 생성)
 
-![Lynx 랜섬웨어 분석 보고서 image 4](../assets/10/image-004.png)
+![Lynx 랜섬웨어 분석 보고서 image 4](../assets/lynx/image-004.png)
 
 - 공격자 공개키 하드코딩
 
-![Lynx 랜섬웨어 분석 보고서 image 5](../assets/10/image-005.png)
-![Lynx 랜섬웨어 분석 보고서 image 6](../assets/10/image-006.png)
+![Lynx 랜섬웨어 분석 보고서 image 5](../assets/lynx/image-005.png)
+![Lynx 랜섬웨어 분석 보고서 image 6](../assets/lynx/image-006.png)
 
 - SHA-512 Hash 함수 (키 파생)
 
-![Lynx 랜섬웨어 분석 보고서 image 7](../assets/10/image-007.png)
+![Lynx 랜섬웨어 분석 보고서 image 7](../assets/lynx/image-007.png)
 
 - SHA-512 업데이트 함수
 
-![Lynx 랜섬웨어 분석 보고서 image 8](../assets/10/image-008.png)
-![Lynx 랜섬웨어 분석 보고서 image 9](../assets/10/image-009.png)
+![Lynx 랜섬웨어 분석 보고서 image 8](../assets/lynx/image-008.png)
+![Lynx 랜섬웨어 분석 보고서 image 9](../assets/lynx/image-009.png)
 
 - SHA-512 압축 함수
 
-![Lynx 랜섬웨어 분석 보고서 image 10](../assets/10/image-010.png)
-![Lynx 랜섬웨어 분석 보고서 image 11](../assets/10/image-011.png)
-![Lynx 랜섬웨어 분석 보고서 image 12](../assets/10/image-012.png)
+![Lynx 랜섬웨어 분석 보고서 image 10](../assets/lynx/image-010.png)
+![Lynx 랜섬웨어 분석 보고서 image 11](../assets/lynx/image-011.png)
+![Lynx 랜섬웨어 분석 보고서 image 12](../assets/lynx/image-012.png)
 
 - 패딩 추가 및 해시 출력 (64바이트)
 
-![Lynx 랜섬웨어 분석 보고서 image 13](../assets/10/image-013.png)
-![Lynx 랜섬웨어 분석 보고서 image 14](../assets/10/image-014.png)
+![Lynx 랜섬웨어 분석 보고서 image 13](../assets/lynx/image-013.png)
+![Lynx 랜섬웨어 분석 보고서 image 14](../assets/lynx/image-014.png)
 
 - AES 키 확장 (10라운드)
 
-![Lynx 랜섬웨어 분석 보고서 image 15](../assets/10/image-015.png)
-![Lynx 랜섬웨어 분석 보고서 image 16](../assets/10/image-016.png)
+![Lynx 랜섬웨어 분석 보고서 image 15](../assets/lynx/image-015.png)
+![Lynx 랜섬웨어 분석 보고서 image 16](../assets/lynx/image-016.png)
 
 - AES 암호화 (AES-128-CTR)
 
-![Lynx 랜섬웨어 분석 보고서 image 17](../assets/10/image-017.png)
-![Lynx 랜섬웨어 분석 보고서 image 18](../assets/10/image-018.png)
-![Lynx 랜섬웨어 분석 보고서 image 19](../assets/10/image-019.png)
+![Lynx 랜섬웨어 분석 보고서 image 17](../assets/lynx/image-017.png)
+![Lynx 랜섬웨어 분석 보고서 image 18](../assets/lynx/image-018.png)
+![Lynx 랜섬웨어 분석 보고서 image 19](../assets/lynx/image-019.png)
 
 - 파일 암호화
 
-![Lynx 랜섬웨어 분석 보고서 image 20](../assets/10/image-020.png)
-![Lynx 랜섬웨어 분석 보고서 image 21](../assets/10/image-021.png)
-![Lynx 랜섬웨어 분석 보고서 image 22](../assets/10/image-022.png)
-![Lynx 랜섬웨어 분석 보고서 image 23](../assets/10/image-023.png)
+![Lynx 랜섬웨어 분석 보고서 image 20](../assets/lynx/image-020.png)
+![Lynx 랜섬웨어 분석 보고서 image 21](../assets/lynx/image-021.png)
+![Lynx 랜섬웨어 분석 보고서 image 22](../assets/lynx/image-022.png)
+![Lynx 랜섬웨어 분석 보고서 image 23](../assets/lynx/image-023.png)
 
 ```
 1. ECDH: shared_secret = curve25519(private_key, attacker_public_key)
@@ -160,10 +160,10 @@ Lynx는 대규모 엔터프라이즈 환경을 타겟팅하므로, 효율적인 
 
 - 파일 처리
 
-![Lynx 랜섬웨어 분석 보고서 image 24](../assets/10/image-024.png)
-![Lynx 랜섬웨어 분석 보고서 image 25](../assets/10/image-025.png)
-![Lynx 랜섬웨어 분석 보고서 image 26](../assets/10/image-026.png)
-![Lynx 랜섬웨어 분석 보고서 image 27](../assets/10/image-027.png)
+![Lynx 랜섬웨어 분석 보고서 image 24](../assets/lynx/image-024.png)
+![Lynx 랜섬웨어 분석 보고서 image 25](../assets/lynx/image-025.png)
+![Lynx 랜섬웨어 분석 보고서 image 26](../assets/lynx/image-026.png)
+![Lynx 랜섬웨어 분석 보고서 image 27](../assets/lynx/image-027.png)
 
 ```
 [파일 처리 과정]
@@ -240,7 +240,7 @@ def derive_lynx_keys(captured_seed):
 
 Lynx 랜섬웨어는 Curve25519와 SHA-512를 결합하여 암호학적으로 매우 견고하게 설계되었습니다. 하지만 **세션 키 생성의 기점이 되는 32바이트 시드 값**이 메모리상에 노출될 수 있다는 점이 복구의 핵심 실마리입니다.
 
-![Lynx 랜섬웨어 분석 보고서 image 28](../assets/10/image-028.svg)
+![Lynx 랜섬웨어 분석 보고서 image 28](../assets/lynx/image-028.svg)
 
 ---
 

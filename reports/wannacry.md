@@ -94,27 +94,27 @@ WannaCry는 다층 구조의 키 관리 체계를 가진다.
 
 - 실행 파일 경로 획득 / 고유한 랜덤 서비스명 생성 (컴퓨터별)
 
-![WannaCry 랜섬웨어 분석 보고서 image 1](../assets/08/image-001.png)
+![WannaCry 랜섬웨어 분석 보고서 image 1](../assets/wannacry/image-001.png)
 
 - 인자 여부에 따른 실행 모드 분기
   - “-i” 인자가 있을 때 : 설치/서비스 모드
 
-![WannaCry 랜섬웨어 분석 보고서 image 2](../assets/08/image-002.png)
-![WannaCry 랜섬웨어 분석 보고서 image 3](../assets/08/image-003.png)
+![WannaCry 랜섬웨어 분석 보고서 image 2](../assets/wannacry/image-002.png)
+![WannaCry 랜섬웨어 분석 보고서 image 3](../assets/wannacry/image-003.png)
 
 - 설치 디렉터리 생성
 
-![WannaCry 랜섬웨어 분석 보고서 image 4](../assets/08/image-004.png)
+![WannaCry 랜섬웨어 분석 보고서 image 4](../assets/wannacry/image-004.png)
 
 - 디렉토리에 Hidden + System 속성 설정
 
-![WannaCry 랜섬웨어 분석 보고서 image 5](../assets/08/image-005.png)
+![WannaCry 랜섬웨어 분석 보고서 image 5](../assets/wannacry/image-005.png)
 
 - tasksche.exe를 Windows 서비스로 등록하고 시작
 
-![WannaCry 랜섬웨어 분석 보고서 image 6](../assets/08/image-006.png)
-![WannaCry 랜섬웨어 분석 보고서 image 7](../assets/08/image-007.png)
-![WannaCry 랜섬웨어 분석 보고서 image 8](../assets/08/image-008.png)
+![WannaCry 랜섬웨어 분석 보고서 image 6](../assets/wannacry/image-006.png)
+![WannaCry 랜섬웨어 분석 보고서 image 7](../assets/wannacry/image-007.png)
+![WannaCry 랜섬웨어 분석 보고서 image 8](../assets/wannacry/image-008.png)
 
 ```
 조건 1: 인자 개수가 2개인가? (WannaCry.exe /i)
@@ -142,29 +142,29 @@ WannaCry는 다층 구조의 키 관리 체계를 가진다.
 
 - “-i” 인자가 없을 때 : 일반 실행 모드
 
-![WannaCry 랜섬웨어 분석 보고서 image 9](../assets/08/image-009.png)
+![WannaCry 랜섬웨어 분석 보고서 image 9](../assets/wannacry/image-009.png)
 
 - 레지스트리에 경로 저장 (지속성 확보)
 
-![WannaCry 랜섬웨어 분석 보고서 image 10](../assets/08/image-010.png)
+![WannaCry 랜섬웨어 분석 보고서 image 10](../assets/wannacry/image-010.png)
 
 - 랜섬웨어 리소스 추출
 
-![WannaCry 랜섬웨어 분석 보고서 image 11](../assets/08/image-011.png)
+![WannaCry 랜섬웨어 분석 보고서 image 11](../assets/wannacry/image-011.png)
 
 - 비트코인 주소 설정
 
-![WannaCry 랜섬웨어 분석 보고서 image 12](../assets/08/image-012.png)
+![WannaCry 랜섬웨어 분석 보고서 image 12](../assets/wannacry/image-012.png)
 
 - 파일 숨김 및 권한 설정
 
-![WannaCry 랜섬웨어 분석 보고서 image 13](../assets/08/image-013.png)
-![WannaCry 랜섬웨어 분석 보고서 image 14](../assets/08/image-014.png)
-![WannaCry 랜섬웨어 분석 보고서 image 15](../assets/08/image-015.png)
+![WannaCry 랜섬웨어 분석 보고서 image 13](../assets/wannacry/image-013.png)
+![WannaCry 랜섬웨어 분석 보고서 image 14](../assets/wannacry/image-014.png)
+![WannaCry 랜섬웨어 분석 보고서 image 15](../assets/wannacry/image-015.png)
 
 - 시스템 호환성 확인
 
-![WannaCry 랜섬웨어 분석 보고서 image 16](../assets/08/image-016.png)
+![WannaCry 랜섬웨어 분석 보고서 image 16](../assets/wannacry/image-016.png)
 
 - 메인 페이로드 복호화 및 실행
   - 암호화 DLL : t.wnry 파일에서 암호화된 DLL 추출 및 복호화
@@ -173,20 +173,20 @@ WannaCry는 다층 구조의 키 관리 체계를 가진다.
   - AES 복호화 : 추출한 AES-128 키로 페이로드 데이터 복호화 (AES-128-CBC)
   - 메모리 반환 : 복호화된 페이로드가 담긴 메모리 주소 반환
 
-![WannaCry 랜섬웨어 분석 보고서 image 17](../assets/08/image-017.png)
-![WannaCry 랜섬웨어 분석 보고서 image 18](../assets/08/image-018.png)
+![WannaCry 랜섬웨어 분석 보고서 image 17](../assets/wannacry/image-017.png)
+![WannaCry 랜섬웨어 분석 보고서 image 18](../assets/wannacry/image-018.png)
 
 - AES-128-CBC 복호화
 
-![WannaCry 랜섬웨어 분석 보고서 image 19](../assets/08/image-019.png)
+![WannaCry 랜섬웨어 분석 보고서 image 19](../assets/wannacry/image-019.png)
 
 - 페이로드 진입점 탐색 (TaskStart 함수)
 
-![WannaCry 랜섬웨어 분석 보고서 image 20](../assets/08/image-020.png)
+![WannaCry 랜섬웨어 분석 보고서 image 20](../assets/wannacry/image-020.png)
 
 - 리소스 정리
 
-![WannaCry 랜섬웨어 분석 보고서 image 21](../assets/08/image-021.png)
+![WannaCry 랜섬웨어 분석 보고서 image 21](../assets/wannacry/image-021.png)
 
 ```
 1. 작업 디렉토리 설정
@@ -339,7 +339,7 @@ WannaCry는 설계 당시 공격자의 마스터 개인키(Master Private Key) �
 
 본 분석을 통해 실시간 API 후킹으로 확보된 **CryptGenRandom**의 페이로드를 활용한 복구 메커니즘을 검증하였다. 이를 통해 공격자와의 타협이나 비용 지불 없이도 감염된 시스템 내부의 원본 파일을 안정적으로 복원할 수 있음을 입증하였으며, 이는 랜섬웨어 대응 전략에 있어 매우 중요한 기술적 근거가 된다.
 
-![WannaCry 랜섬웨어 분석 보고서 image 22](../assets/08/image-022.svg)
+![WannaCry 랜섬웨어 분석 보고서 image 22](../assets/wannacry/image-022.svg)
 
 ### **7. 대응 및 예방 가이드 (Mitigation & Recovery)**
 

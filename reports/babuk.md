@@ -101,7 +101,7 @@
 
 - 본 랜섬웨어는 보안 강화를 위해 두 개의 독립적인 키스트림을 연쇄적으로 적용하는 이중 암호화 방식을 채택하고 있다.
 
-![Babuk 랜섬웨어 분석 보고서 image 1](../assets/05/image-001.png)
+![Babuk 랜섬웨어 분석 보고서 image 1](../assets/babuk/image-001.png)
 
 - **카운터 특이사항:** 각 파일 암호화 시 ChaCha20의 블록 카운터는 항상 **0x14(20)**에서 시작하여 1씩 증가한다. 이 고정된 시작 카운터 값은 복호화 도구 제작 시 반드시 반영되어야 하는 핵심 요소이다.
 
@@ -111,141 +111,141 @@
 
 - 파일 열기 및 해당 파일 사용 중인 프로세스 강제 종료
 
-![Babuk 랜섬웨어 분석 보고서 image 2](../assets/05/image-002.png)
+![Babuk 랜섬웨어 분석 보고서 image 2](../assets/babuk/image-002.png)
 
 - 파일 크기에 따른 암호화
 
-![Babuk 랜섬웨어 분석 보고서 image 3](../assets/05/image-003.png)
+![Babuk 랜섬웨어 분석 보고서 image 3](../assets/babuk/image-003.png)
 
 - 디렉터리를 재귀적으로 탐색 및 암호화 후 확장자 추가
 
-![Babuk 랜섬웨어 분석 보고서 image 4](../assets/05/image-004.png)
+![Babuk 랜섬웨어 분석 보고서 image 4](../assets/babuk/image-004.png)
 
 - 랜섬노트 생성
 
-![Babuk 랜섬웨어 분석 보고서 image 5](../assets/05/image-005.png)
-![Babuk 랜섬웨어 분석 보고서 image 6](../assets/05/image-006.png)
+![Babuk 랜섬웨어 분석 보고서 image 5](../assets/babuk/image-005.png)
+![Babuk 랜섬웨어 분석 보고서 image 6](../assets/babuk/image-006.png)
 
 - 명령줄 옵션에 따른 암호화 처리
 
-![Babuk 랜섬웨어 분석 보고서 image 7](../assets/05/image-007.png)
+![Babuk 랜섬웨어 분석 보고서 image 7](../assets/babuk/image-007.png)
 
 - 휴지통 영구 삭제
 
-![Babuk 랜섬웨어 분석 보고서 image 8](../assets/05/image-008.png)
+![Babuk 랜섬웨어 분석 보고서 image 8](../assets/babuk/image-008.png)
 
 - 암호화 전체 과정
 
-![Babuk 랜섬웨어 분석 보고서 image 9](../assets/05/image-009.png)
-![Babuk 랜섬웨어 분석 보고서 image 10](../assets/05/image-010.png)
+![Babuk 랜섬웨어 분석 보고서 image 9](../assets/babuk/image-009.png)
+![Babuk 랜섬웨어 분석 보고서 image 10](../assets/babuk/image-010.png)
 
 - 안전한 난수 생성 (88바이트, ChaCha20 시드용)
 
-![Babuk 랜섬웨어 분석 보고서 image 11](../assets/05/image-011.png)
+![Babuk 랜섬웨어 분석 보고서 image 11](../assets/babuk/image-011.png)
 
 - ChaCha20 스트림 암호화
 
-![Babuk 랜섬웨어 분석 보고서 image 12](../assets/05/image-012.png)
+![Babuk 랜섬웨어 분석 보고서 image 12](../assets/babuk/image-012.png)
 
 - ECDH 공개키 생성
 
-![Babuk 랜섬웨어 분석 보고서 image 13](../assets/05/image-013.png)
+![Babuk 랜섬웨어 분석 보고서 image 13](../assets/babuk/image-013.png)
 
 - ECDH 공유 비밀키 생성
 
-![Babuk 랜섬웨어 분석 보고서 image 14](../assets/05/image-014.png)
+![Babuk 랜섬웨어 분석 보고서 image 14](../assets/babuk/image-014.png)
 
 - 공유 비밀키의 SHA-256 해시 값 계산
 
-![Babuk 랜섬웨어 분석 보고서 image 15](../assets/05/image-015.png)
+![Babuk 랜섬웨어 분석 보고서 image 15](../assets/babuk/image-015.png)
 
 - 공유 비밀키의 12바이트 최종 암호화 키 사용
 
-![Babuk 랜섬웨어 분석 보고서 image 16](../assets/05/image-016.png)
+![Babuk 랜섬웨어 분석 보고서 image 16](../assets/babuk/image-016.png)
 
 - 공개키 파일 저장
 
-![Babuk 랜섬웨어 분석 보고서 image 17](../assets/05/image-017.png)
+![Babuk 랜섬웨어 분석 보고서 image 17](../assets/babuk/image-017.png)
 
 - ChaCha20 스트림 암호화
 
-![Babuk 랜섬웨어 분석 보고서 image 18](../assets/05/image-018.png)
+![Babuk 랜섬웨어 분석 보고서 image 18](../assets/babuk/image-018.png)
 
 - ChaCha20 라운드 함수 (20라운드)
 
-![Babuk 랜섬웨어 분석 보고서 image 19](../assets/05/image-019.png)
+![Babuk 랜섬웨어 분석 보고서 image 19](../assets/babuk/image-019.png)
 
 - ChaCha20 상태 배열 초기화
 
-![Babuk 랜섬웨어 분석 보고서 image 20](../assets/05/image-020.png)
+![Babuk 랜섬웨어 분석 보고서 image 20](../assets/babuk/image-020.png)
 
 - 32비트 좌측 순환 시프트 (ROL)
 
-![Babuk 랜섬웨어 분석 보고서 image 21](../assets/05/image-021.png)
+![Babuk 랜섬웨어 분석 보고서 image 21](../assets/babuk/image-021.png)
 
 - SHA-256 해시 함수
 
-![Babuk 랜섬웨어 분석 보고서 image 22](../assets/05/image-022.png)
+![Babuk 랜섬웨어 분석 보고서 image 22](../assets/babuk/image-022.png)
 
 - SHA-256 초기화
 
-![Babuk 랜섬웨어 분석 보고서 image 23](../assets/05/image-023.png)
+![Babuk 랜섬웨어 분석 보고서 image 23](../assets/babuk/image-023.png)
 
 - SHA-256 업데이트
 
-![Babuk 랜섬웨어 분석 보고서 image 24](../assets/05/image-024.png)
+![Babuk 랜섬웨어 분석 보고서 image 24](../assets/babuk/image-024.png)
 
 - SHA-256 패딩 추가
 
-![Babuk 랜섬웨어 분석 보고서 image 25](../assets/05/image-025.png)
+![Babuk 랜섬웨어 분석 보고서 image 25](../assets/babuk/image-025.png)
 
 - SHA-256 변환
 
-![Babuk 랜섬웨어 분석 보고서 image 26](../assets/05/image-026.png)
-![Babuk 랜섬웨어 분석 보고서 image 27](../assets/05/image-027.png)
+![Babuk 랜섬웨어 분석 보고서 image 26](../assets/babuk/image-026.png)
+![Babuk 랜섬웨어 분석 보고서 image 27](../assets/babuk/image-027.png)
 
 - SHA-256 압축
 
-![Babuk 랜섬웨어 분석 보고서 image 28](../assets/05/image-028.png)
+![Babuk 랜섬웨어 분석 보고서 image 28](../assets/babuk/image-028.png)
 
 - 타원곡선 스칼라 곱셈
 
-![Babuk 랜섬웨어 분석 보고서 image 29](../assets/05/image-029.png)
+![Babuk 랜섬웨어 분석 보고서 image 29](../assets/babuk/image-029.png)
 
 - 확장 유클리드 알고리즘
 
-![Babuk 랜섬웨어 분석 보고서 image 30](../assets/05/image-030.png)
+![Babuk 랜섬웨어 분석 보고서 image 30](../assets/babuk/image-030.png)
 
 - 네트워크 공유 폴더 열거 및 암호화 (재귀)
 
-![Babuk 랜섬웨어 분석 보고서 image 31](../assets/05/image-031.png)
-![Babuk 랜섬웨어 분석 보고서 image 32](../assets/05/image-032.png)
+![Babuk 랜섬웨어 분석 보고서 image 31](../assets/babuk/image-031.png)
+![Babuk 랜섬웨어 분석 보고서 image 32](../assets/babuk/image-032.png)
 
 - WoW64 리디렉션 비활성화
 
-![Babuk 랜섬웨어 분석 보고서 image 33](../assets/05/image-033.png)
+![Babuk 랜섬웨어 분석 보고서 image 33](../assets/babuk/image-033.png)
 
 - VSS(Volume Shadow Service) 삭제
 
-![Babuk 랜섬웨어 분석 보고서 image 34](../assets/05/image-034.png)
+![Babuk 랜섬웨어 분석 보고서 image 34](../assets/babuk/image-034.png)
 
 - 파일 잠금 해제 및 백업/보안 무력화
 
-![Babuk 랜섬웨어 분석 보고서 image 35](../assets/05/image-035.png)
-![Babuk 랜섬웨어 분석 보고서 image 36](../assets/05/image-036.png)
-![Babuk 랜섬웨어 분석 보고서 image 37](../assets/05/image-037.png)
+![Babuk 랜섬웨어 분석 보고서 image 35](../assets/babuk/image-035.png)
+![Babuk 랜섬웨어 분석 보고서 image 36](../assets/babuk/image-036.png)
+![Babuk 랜섬웨어 분석 보고서 image 37](../assets/babuk/image-037.png)
 
 - 숨겨진 볼륨 마운트
 
-![Babuk 랜섬웨어 분석 보고서 image 38](../assets/05/image-038.png)
+![Babuk 랜섬웨어 분석 보고서 image 38](../assets/babuk/image-038.png)
 
 - 크리티컬 섹션 초기화
 
-![Babuk 랜섬웨어 분석 보고서 image 39](../assets/05/image-039.png)
+![Babuk 랜섬웨어 분석 보고서 image 39](../assets/babuk/image-039.png)
 
 - Anti-Debugging (프로세스 강제 종료)
 
-![Babuk 랜섬웨어 분석 보고서 image 40](../assets/05/image-040.png)
+![Babuk 랜섬웨어 분석 보고서 image 40](../assets/babuk/image-040.png)
 
 ### **5. 복호화 기술 분석 (Decryption Strategy)**
 
@@ -284,7 +284,7 @@ def extract_keys(dump_data):
 
 Babuk은 두 개의 독립적인 ChaCha20 키스트림을 생성하여 평문과 연쇄적으로 XOR 하는 **이중 암호화(Double XOR)** 방식을 사용한다. 하지만 XOR 연산의 교환법칙과 가역성에 의해, 확보된 두 개의 키스트림을 암호문에 적용하면 원본 데이터 복구가 가능하다.
 
-![Babuk 랜섬웨어 분석 보고서 image 41](../assets/05/image-041.png)
+![Babuk 랜섬웨어 분석 보고서 image 41](../assets/babuk/image-041.png)
 
 (여기서 ***P***는 평문, ***C***는 암호문, ***KS***는 각 키에 의해 생성된 키스트림 블록)
 
@@ -326,7 +326,7 @@ Babuk 랜섬웨어의 전체 공격 프로세스는 다음과 같이 요약된�
 3. **암호화 실행 단계:** 모든 대상 파일에 대해 파생된 고정 키를 재사용하여 **이중 ChaCha20 XOR** 암호화 수행. 이때 블록 카운터는 항상 **0x14**에서 시작.
 4. **최종화 단계:** 암호화된 파일의 확장자를 *.\_\_NIST\_K571\_\_*로 변경하고, 공격자의 공개키 정보가 담긴 *ecdh\_pub\_k.bin* 저장 및 랜섬노트 생성.
 
-![Babuk 랜섬웨어 분석 보고서 image 42](../assets/05/image-042.svg)
+![Babuk 랜섬웨어 분석 보고서 image 42](../assets/babuk/image-042.svg)
 
 ---
 

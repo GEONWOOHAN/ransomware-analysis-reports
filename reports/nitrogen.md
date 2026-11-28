@@ -75,29 +75,29 @@ Nitrogen은 파일 크기를 기준으로 암호화 범위를 결정하는 세�
 
 - Curve25519 개인 키 생성
 
-![Nitrogen 랜섬웨어 분석 보고서 image 1](../assets/07/image-001.png)
-![Nitrogen 랜섬웨어 분석 보고서 image 2](../assets/07/image-002.png)
+![Nitrogen 랜섬웨어 분석 보고서 image 1](../assets/nitrogen/image-001.png)
+![Nitrogen 랜섬웨어 분석 보고서 image 2](../assets/nitrogen/image-002.png)
 
 - Curve25519 공유 키 계산
 
-1. 역원 계산 함수![Nitrogen 랜섬웨어 분석 보고서 image 3](../assets/07/image-003.png)
-2. 필드 곱셈 함수![Nitrogen 랜섬웨어 분석 보고서 image 4](../assets/07/image-004.png)
-   ![Nitrogen 랜섬웨어 분석 보고서 image 5](../assets/07/image-005.png)
-3. 필드 원소 정규화 함수![Nitrogen 랜섬웨어 분석 보고서 image 6](../assets/07/image-006.png)
-   ![Nitrogen 랜섬웨어 분석 보고서 image 7](../assets/07/image-007.png)
+1. 역원 계산 함수![Nitrogen 랜섬웨어 분석 보고서 image 3](../assets/nitrogen/image-003.png)
+2. 필드 곱셈 함수![Nitrogen 랜섬웨어 분석 보고서 image 4](../assets/nitrogen/image-004.png)
+   ![Nitrogen 랜섬웨어 분석 보고서 image 5](../assets/nitrogen/image-005.png)
+3. 필드 원소 정규화 함수![Nitrogen 랜섬웨어 분석 보고서 image 6](../assets/nitrogen/image-006.png)
+   ![Nitrogen 랜섬웨어 분석 보고서 image 7](../assets/nitrogen/image-007.png)
 
 - 파일 열기 (쓰기 권한 추가)
 
-![Nitrogen 랜섬웨어 분석 보고서 image 8](../assets/07/image-008.png)
+![Nitrogen 랜섬웨어 분석 보고서 image 8](../assets/nitrogen/image-008.png)
 
 - 파일 암호화 여부 확인
 
-![Nitrogen 랜섬웨어 분석 보고서 image 9](../assets/07/image-009.png)
+![Nitrogen 랜섬웨어 분석 보고서 image 9](../assets/nitrogen/image-009.png)
 
 - 파일 크기에 따른 암호화
 
-![Nitrogen 랜섬웨어 분석 보고서 image 10](../assets/07/image-010.png)
-![Nitrogen 랜섬웨어 분석 보고서 image 11](../assets/07/image-011.png)
+![Nitrogen 랜섬웨어 분석 보고서 image 10](../assets/nitrogen/image-010.png)
+![Nitrogen 랜섬웨어 분석 보고서 image 11](../assets/nitrogen/image-011.png)
 
 - **파일 크기 <= 1 MB (0x100000)** (작은 파일 전체 암호화)
   - 스트림 암호화 : ChaCha8 (36바이트 키)
@@ -106,8 +106,8 @@ Nitrogen은 파일 크기를 기준으로 암호화 범위를 결정하는 세�
   - 파일 전체를 64바이트씩 암호화
   - 카운터가 0부터 순차적으로 증가
 
-![Nitrogen 랜섬웨어 분석 보고서 image 12](../assets/07/image-012.png)
-![Nitrogen 랜섬웨어 분석 보고서 image 13](../assets/07/image-013.png)
+![Nitrogen 랜섬웨어 분석 보고서 image 12](../assets/nitrogen/image-012.png)
+![Nitrogen 랜섬웨어 분석 보고서 image 13](../assets/nitrogen/image-013.png)
 
 - **파일 크기 > 1 MB (0x100000)** (큰 파일 일부 암호화)
   - 스트림 암호화 : ChaCha8 (37바이트 키)
@@ -127,16 +127,16 @@ Nitrogen은 파일 크기를 기준으로 암호화 범위를 결정하는 세�
   - 카운터가 0부터 암호화 블록에서만 순차적으로 증가
   - 암호화/평문/암호화/평문/…/Footer 구조
 
-![Nitrogen 랜섬웨어 분석 보고서 image 14](../assets/07/image-014.png)
-![Nitrogen 랜섬웨어 분석 보고서 image 15](../assets/07/image-015.png)
-![Nitrogen 랜섬웨어 분석 보고서 image 16](../assets/07/image-016.png)
-![Nitrogen 랜섬웨어 분석 보고서 image 17](../assets/07/image-017.png)
-![Nitrogen 랜섬웨어 분석 보고서 image 18](../assets/07/image-018.png)
+![Nitrogen 랜섬웨어 분석 보고서 image 14](../assets/nitrogen/image-014.png)
+![Nitrogen 랜섬웨어 분석 보고서 image 15](../assets/nitrogen/image-015.png)
+![Nitrogen 랜섬웨어 분석 보고서 image 16](../assets/nitrogen/image-016.png)
+![Nitrogen 랜섬웨어 분석 보고서 image 17](../assets/nitrogen/image-017.png)
+![Nitrogen 랜섬웨어 분석 보고서 image 18](../assets/nitrogen/image-018.png)
 
 - ChaCha8 스트림 암호화 함수
 
-![Nitrogen 랜섬웨어 분석 보고서 image 19](../assets/07/image-019.png)
-![Nitrogen 랜섬웨어 분석 보고서 image 20](../assets/07/image-020.png)
+![Nitrogen 랜섬웨어 분석 보고서 image 19](../assets/nitrogen/image-019.png)
+![Nitrogen 랜섬웨어 분석 보고서 image 20](../assets/nitrogen/image-020.png)
 
 - 파일 푸터(Footer)에 메타데이터 저장
 
@@ -148,13 +148,13 @@ Nitrogen은 파일 크기를 기준으로 암호화 범위를 결정하는 세�
 | 메타데이터 (Config) | 32 Bytes | 키 오프셋, 암호화 비율, 원본 파일 크기 등 |
 | 암호화 마커 (Marker) | 16 Bytes | 이 파일이 암호화되었음을 나타내는 고유 시그니처 |
 
-![Nitrogen 랜섬웨어 분석 보고서 image 21](../assets/07/image-021.png)
-![Nitrogen 랜섬웨어 분석 보고서 image 22](../assets/07/image-022.png)
-![Nitrogen 랜섬웨어 분석 보고서 image 23](../assets/07/image-023.png)
+![Nitrogen 랜섬웨어 분석 보고서 image 21](../assets/nitrogen/image-021.png)
+![Nitrogen 랜섬웨어 분석 보고서 image 22](../assets/nitrogen/image-022.png)
+![Nitrogen 랜섬웨어 분석 보고서 image 23](../assets/nitrogen/image-023.png)
 
 - 암호화된 파일 확장자(.NITROGEN) 추가
 
-![Nitrogen 랜섬웨어 분석 보고서 image 24](../assets/07/image-024.png)
+![Nitrogen 랜섬웨어 분석 보고서 image 24](../assets/nitrogen/image-024.png)
 
 ### **5. 복호화 기술 분석 (Decryption Strategy)**
 
@@ -249,7 +249,7 @@ def calculate_partial_params(file_size, a4):
 4. **암호화 수행 :** 선택된 모드에 따라 ChaCha8 엔진 가동 (Full 또는 Striping).
 5. **Footer 작성 :** 파일 끝에 복구용 메타데이터 기록 및 **.NITROGEN** 확장자 추가.
 
-![Nitrogen 랜섬웨어 분석 보고서 image 25](../assets/07/image-025.svg)
+![Nitrogen 랜섬웨어 분석 보고서 image 25](../assets/nitrogen/image-025.svg)
 
 ---
 

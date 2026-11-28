@@ -100,11 +100,11 @@ Donut 랜섬웨어는 실행 초기 단계에서 사용자와 보안 솔루션�
   - **SetCompatibleTextRenderingDefault():** 텍스트 렌더링 방식으로 GDI 사용
   - **Run(new Form1()):** Form1 인스턴스 생성
 
-![Donut 랜섬웨어 분석 보고서 image 1](../assets/06/image-001.png)
+![Donut 랜섬웨어 분석 보고서 image 1](../assets/donut/image-001.png)
 
 - **Form1** 객체
 
-![Donut 랜섬웨어 분석 보고서 image 2](../assets/06/image-002.png)
+![Donut 랜섬웨어 분석 보고서 image 2](../assets/donut/image-002.png)
 
 - **InitializeComponent():** Layout 설정 및 재배치
   - **base.SuspendLayout() & ResumeLayout(false):** 컨트롤들이 배치되는 동안 화면이 깜빡거리거나 레이아웃이 매번 다시 계산되는 것을 방지하기 위해 일시적으로 레이아웃 로직을 멈췄다가 마지막에 다시 가동
@@ -113,15 +113,15 @@ Donut 랜섬웨어는 실행 초기 단계에서 사용자와 보안 솔루션�
   - **base.StartPosition = FormStartPosition.CenterScreen:** 창이 나타날 때 모니터의 정중앙에 위치
   - **base.ClientSize = new Size(168, 162):** 창의 내부 크기를 가로 168, 세로 162 픽셀로 아주 작게 설정
 
-![Donut 랜섬웨어 분석 보고서 image 3](../assets/06/image-003.png)
+![Donut 랜섬웨어 분석 보고서 image 3](../assets/donut/image-003.png)
 
 - **Hide():** 현재 창(Form)이나 컨트롤을 화면에서 보이지 않게 숨김
 
-![Donut 랜섬웨어 분석 보고서 image 4](../assets/06/image-004.png)
+![Donut 랜섬웨어 분석 보고서 image 4](../assets/donut/image-004.png)
 
 - **작업표시줄에서 숨기기**
 
-![Donut 랜섬웨어 분석 보고서 image 5](../assets/06/image-005.png)
+![Donut 랜섬웨어 분석 보고서 image 5](../assets/donut/image-005.png)
 
 - **cryptInit():** Rijndael(AES) 대칭 함수 개체 생성
   - **KeySize** = 256 → AES-256
@@ -129,23 +129,23 @@ Donut 랜섬웨어는 실행 초기 단계에서 사용자와 보안 솔루션�
   - **Padding** = PaddingMode.None → 블록에 맞지 않는 데이터는 패딩하지 않음
   - **Mode** = CipherMode.CBC → AES-256-CBC
 
-![Donut 랜섬웨어 분석 보고서 image 6](../assets/06/image-006.png)
+![Donut 랜섬웨어 분석 보고서 image 6](../assets/donut/image-006.png)
 
 - **LiveFileSysEncrypt():** Key 생성, File 암호화, RansomNote 생성하는 함수
 
-![Donut 랜섬웨어 분석 보고서 image 7](../assets/06/image-007.png)
+![Donut 랜섬웨어 분석 보고서 image 7](../assets/donut/image-007.png)
 
 - **GetDriveLetters():** 사용자 PC 내 드라이브 탐색
   - **DriveInfo.GetDrives():** 현재 컴퓨터에 인식된 모든 드라이브(C, D, USB, CD-ROM 등)의 정보를 배열로 가져온다.
   - **if (driveInfo.DriveType == DriveType.Fixed):** 드라이브 타입이 '**Fixed(고정식)**' (HDD/SDD)인 것만 골라낸다.
   - **drives.Add(driveInfo.RootDirectory.FullName):** 해당 드라이브의 최상위 경로(예: **C:\**)를 리스트에 담는다.
 
-![Donut 랜섬웨어 분석 보고서 image 8](../assets/06/image-008.png)
+![Donut 랜섬웨어 분석 보고서 image 8](../assets/donut/image-008.png)
 
 - **NewGuid():** ole32.dll을 사용해서 **GUID 생성**
 - **GetHashCode():** 메모리 내부 참조 기반의 유일 식별 숫자를 생성(**Hash**)
 
-![Donut 랜섬웨어 분석 보고서 image 9](../assets/06/image-009.png)
+![Donut 랜섬웨어 분석 보고서 image 9](../assets/donut/image-009.png)
 
 - **GenerateCoupon():** 32byte 문자열 반환 → **.donut\_key**와 .**donut\_id**에 저장됨 (length=32, seed=GUID를 이용해 생성한 Hash 값)
   - **Random random = new Random(seed):** 전달 받은 seed 값을 기반으로 난수 생성기를 초기화한다.
@@ -154,22 +154,22 @@ Donut 랜섬웨어는 실행 초기 단계에서 사용자와 보안 솔루션�
   - **StringBuilder stringBuilder = new StringBuilder(length):** StringBuilder를 사용하여 문자열을 합친다. -> 32비트만큼 공간 확보
   - **for 루프와 random.Next(...):** text.length(62)만큼 반복하면서, 문자열에서 무작위로 하나를 뽑아가며 문자열을 완성한다.
 
-![Donut 랜섬웨어 분석 보고서 image 10](../assets/06/image-010.png)
+![Donut 랜섬웨어 분석 보고서 image 10](../assets/donut/image-010.png)
 
 - **landingPath:** 윈도우의 임시 폴더(Temp) 경로를 활용하여 프로그램 실행 중에 자신이 사용할 **실행 파일(.exe)**의 경로를 생성
 
-![Donut 랜섬웨어 분석 보고서 image 11](../assets/06/image-011.png)
-![Donut 랜섬웨어 분석 보고서 image 12](../assets/06/image-012.png)
+![Donut 랜섬웨어 분석 보고서 image 11](../assets/donut/image-011.png)
+![Donut 랜섬웨어 분석 보고서 image 12](../assets/donut/image-012.png)
 
 - **string4:** 랜섬웨어(Donut)의 결제 안내 문구를 생성(donut\_id + **비트코인 지갑 주소**)
 
-![Donut 랜섬웨어 분석 보고서 image 13](../assets/06/image-013.png)
-![Donut 랜섬웨어 분석 보고서 image 14](../assets/06/image-014.png)
+![Donut 랜섬웨어 분석 보고서 image 13](../assets/donut/image-013.png)
+![Donut 랜섬웨어 분석 보고서 image 14](../assets/donut/image-014.png)
 
 - **decryptLandingStr:** 랜섬노트의 협박 문구 전체를 담고 있는 문자열 변수
 
-![Donut 랜섬웨어 분석 보고서 image 15](../assets/06/image-015.png)
-![Donut 랜섬웨어 분석 보고서 image 16](../assets/06/image-016.png)
+![Donut 랜섬웨어 분석 보고서 image 15](../assets/donut/image-015.png)
+![Donut 랜섬웨어 분석 보고서 image 16](../assets/donut/image-016.png)
 
 ```
 Hi. All your files have been ENCRYPTED by DONUT Ransomware. Do you want to restore your files? 
@@ -182,12 +182,12 @@ wallet is: 1MVB7wbe...
   - **byte[] bytes = Convert.FromBase64String(Form1.landingStr):** 실행파일(.exe)의 원본 데이터를 **Base64로 인코딩**(코드 내부에 파일을 숨김)
   - **File.WriteAllBytes(Form1.landingPath, bytes):** 다시 바이너리(byte[]) 데이터로 변환하여 임시 폴더(Temp) 경로에 파일로 직접 씀(**Drop**)
 
-![Donut 랜섬웨어 분석 보고서 image 17](../assets/06/image-017.png)
+![Donut 랜섬웨어 분석 보고서 image 17](../assets/donut/image-017.png)
 
 - **SetStartup():** Windows 실행 시, donut.exe가 **자동 실행**되도록 **Registry에 등록**
   - **Registry.CurrentUser.OpenSubKey("SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run", true).SetValue("donut.exe", path):** 현재 윈도우 사용자의 설정 저장소(레지스트리)에 접근하여 윈도우가 시작될 때 자동으로 실행할 프로그램 목록이 담긴 경로(Run 키)를 열고, donut.exe라는 이름으로 앞서 writeLanding()을 통해 생성했던 악성 파일의 경로(landingPath)를 등록한다.
 
-![Donut 랜섬웨어 분석 보고서 image 18](../assets/06/image-018.png)
+![Donut 랜섬웨어 분석 보고서 image 18](../assets/donut/image-018.png)
 
 - **sendInfoThread():** 감염된 PC의 정보와 암호화 키를 해커의 서버(C&C 서버)로 전송하는 통신 함수
   - **Environment.OSVersion:** 현재 감염된 PC의 윈도우 버전 정보를 가져온다. (예: Windows 10, 11 등)
@@ -196,8 +196,8 @@ wallet is: 1MVB7wbe...
     - 서버로부터 "ok"라는 응답을 받을 때까지 최대 10번 전송을 시도한다.
     - **Thread.Sleep(1000)**을 통해 1초 간격으로 재시도하여 서버 부하나 네트워크 불안정에 대응한다.
 
-![Donut 랜섬웨어 분석 보고서 image 19](../assets/06/image-019.png)
-![Donut 랜섬웨어 분석 보고서 image 20](../assets/06/image-020.png)
+![Donut 랜섬웨어 분석 보고서 image 19](../assets/donut/image-019.png)
+![Donut 랜섬웨어 분석 보고서 image 20](../assets/donut/image-020.png)
 
 - **insertData():** 외부 서버(C&C 서버)로 피해자의 개인 정보를 전송하는 통신 로직
   - **string address = "<http://88.99.48.80/donut/client.php>":**
@@ -212,7 +212,7 @@ wallet is: 1MVB7wbe...
 
 - **if (array.Length == 2):** 서버에서 응답을 받았을 때 데이터 길이가 2글자("ok")라면 성공으로 간주하고 **Exception("ok")**를 반환한다.
 
-![Donut 랜섬웨어 분석 보고서 image 21](../assets/06/image-021.png)
+![Donut 랜섬웨어 분석 보고서 image 21](../assets/donut/image-021.png)
 
 - **setKey():** 암호화에 사용할 키를 설정하는 로직
   - **Encoding.GetEncoding(1251):**
@@ -226,8 +226,8 @@ wallet is: 1MVB7wbe...
   - **Form1.rijndaelAlg.Key = Form1.x1:**
     - AES-256-CBC의 세션 키로 설정된다.
 
-![Donut 랜섬웨어 분석 보고서 image 22](../assets/06/image-022.png)
-![Donut 랜섬웨어 분석 보고서 image 23](../assets/06/image-023.png)
+![Donut 랜섬웨어 분석 보고서 image 22](../assets/donut/image-022.png)
+![Donut 랜섬웨어 분석 보고서 image 23](../assets/donut/image-023.png)
 
 - **cryptDrive():** 실제 파일을 찾아다니며 암호화를 수행하는 재귀 탐색 알고리즘
   - **재귀적 폴더 탐색 (Recursive Scan):**
@@ -240,8 +240,8 @@ wallet is: 1MVB7wbe...
   - **랜섬노트 생성:**
     - **File.WriteAllText(..., "decrypt.txt"):** 암호화가 진행된 폴더마다 이전에 생성한 **decryptLandingStr**(비트코인 요구 문구) 내용을 담은 **decrypt.txt** 파일을 생성한다.
 
-![Donut 랜섬웨어 분석 보고서 image 24](../assets/06/image-024.png)
-![Donut 랜섬웨어 분석 보고서 image 25](../assets/06/image-025.png)
+![Donut 랜섬웨어 분석 보고서 image 24](../assets/donut/image-024.png)
+![Donut 랜섬웨어 분석 보고서 image 25](../assets/donut/image-025.png)
 
 - **checkStopList()**: 암호화 대상에서 제외할 파일이나 폴더를 걸러내는 '화이트리스트(Whitelist) 검사' 함수
   - **Form1.stop\_list\_files**:
@@ -249,16 +249,16 @@ wallet is: 1MVB7wbe...
   - **Form1.stop\_list\_path**:
     - 암호화에서 제외할 폴더 경로 목록 (예: *C:\\Windows*, *C:\\Program Files*, *AppData* 등)
 
-![Donut 랜섬웨어 분석 보고서 image 26](../assets/06/image-026.png)
-![Donut 랜섬웨어 분석 보고서 image 27](../assets/06/image-027.png)
+![Donut 랜섬웨어 분석 보고서 image 26](../assets/donut/image-026.png)
+![Donut 랜섬웨어 분석 보고서 image 27](../assets/donut/image-027.png)
 
 - **extensions\_target**: 암호화 대상 확장자 목록
 
-![Donut 랜섬웨어 분석 보고서 image 28](../assets/06/image-028.png)
+![Donut 랜섬웨어 분석 보고서 image 28](../assets/donut/image-028.png)
 
 - **cryptFileThread()**: 개별 파일을 암호화하고, 원본을 삭제
 
-![Donut 랜섬웨어 분석 보고서 image 29](../assets/06/image-029.png)
+![Donut 랜섬웨어 분석 보고서 image 29](../assets/donut/image-029.png)
 
 - **enCrytp()**: AES(Rijndael) 알고리즘을 사용한 파일 입출력 스트림 암호화 과정
   - **BinaryWriter & BinaryReader**: 파일을 텍스트가 아닌 바이너리(0과 1의 데이터) 단위로 정밀하게 읽고 쓰기 위해 사용한다. 원본 파일(**sourceFName**)을 읽어서 암호화된 파일(**outFName**)을 생성한다.
@@ -267,7 +267,7 @@ wallet is: 1MVB7wbe...
   - **while 루프와 blockSize**: 파일 전체를 한꺼번에 읽으면 메모리가 부족할 수 있으므로, 파일을 일정한 크기(**blockSize**)씩 쪼개서 읽고 암호화한다.
   - **binaryWriter.Write(Convert.ToByte(Form1.blockSize - num))**: 파일의 마지막 부분에서 블록 크기가 딱 맞지 않을 때 발생하는 여백(Padding) 정보를 파일 끝에 기록한다. 나중에 복구할 때 이 정보를 알아야 원본 크기로 되돌릴 수 있기 때문이다.
 
-![Donut 랜섬웨어 분석 보고서 image 30](../assets/06/image-030.png)
+![Donut 랜섬웨어 분석 보고서 image 30](../assets/donut/image-030.png)
 
 ### **5. 메모리 덤프 분석 과정 (WinDbg)**
 
@@ -292,22 +292,22 @@ Donut 랜섬웨어 탐지 시, 메모리 덤프 파일을 분석하면 **암호�
 - **암호화 객체 검색**: 힙 메모리에서 *Rijndael* 암호화 객체의 타입 정보(Method Table)를 찾는다.
   - !dumpheap -stat -type Rijndael
 
-![Donut 랜섬웨어 분석 보고서 image 31](../assets/06/image-031.png)
+![Donut 랜섬웨어 분석 보고서 image 31](../assets/donut/image-031.png)
 
 - **객체 인스턴스 주소 확인:** 위에서 찾은 Method Table 주소를 이용해 실제 객체의 메모리 주소를 찾는다.
   - !dumpheap -mt <RijndaelManaged의\_MT\_주소>
 
-![Donut 랜섬웨어 분석 보고서 image 32](../assets/06/image-032.png)
+![Donut 랜섬웨어 분석 보고서 image 32](../assets/donut/image-032.png)
 
 - **객체 내부 필드 확인**: 객체 주소를 이용해 내부 멤버 변수를 확인하고, 키 배열을 가리키는 *KeyValue* 필드의 주소를 찾는다.
   - !do <RijndaelManaged의\_객체\_주소>
 
-![Donut 랜섬웨어 분석 보고서 image 33](../assets/06/image-033.png)
+![Donut 랜섬웨어 분석 보고서 image 33](../assets/donut/image-033.png)
 
 - **키 데이터 덤프**: *KeyValue*가 가리키는 주소의 메모리를 32바이트만큼 덤프하여 최종 키를 확인한다.
   - db <KeyValue\_배열의\_주소> L20
 
-![Donut 랜섬웨어 분석 보고서 image 34](../assets/06/image-034.png)
+![Donut 랜섬웨어 분석 보고서 image 34](../assets/donut/image-034.png)
 
 ---
 
@@ -316,28 +316,28 @@ Donut 랜섬웨어 탐지 시, 메모리 덤프 파일을 분석하면 **암호�
 - **메인 객체 검색**: 랜섬웨어의 메인 *Form1* 객체의 타입 정보(Method Table)를 찾는다.
   - !dumpheap -stat -type lulu\_cry.Form1
 
-![Donut 랜섬웨어 분석 보고서 image 35](../assets/06/image-035.png)
+![Donut 랜섬웨어 분석 보고서 image 35](../assets/donut/image-035.png)
 
 - **메인 객체 인스턴스 주소 확인**: 위에서 찾은 Method Table 주소를 이용해 *Form1* 객체의 실제 메모리 주소를 찾는다.
   - !dumpheap -mt <Form1의\_MT\_주소>
 
-![Donut 랜섬웨어 분석 보고서 image 36](../assets/06/image-036.png)
+![Donut 랜섬웨어 분석 보고서 image 36](../assets/donut/image-036.png)
 
 - **객체 내부 필드 확인**: *Form1* 객체 내부를 확인하여 IV인 *y1* 변수와 키인 *donut\_key* 변수의 주소를 찾는다.
   - !do <Form1의\_객체\_주소>
 
-![Donut 랜섬웨어 분석 보고서 image 37](../assets/06/image-037.png)
-![Donut 랜섬웨어 분석 보고서 image 38](../assets/06/image-038.png)
+![Donut 랜섬웨어 분석 보고서 image 37](../assets/donut/image-037.png)
+![Donut 랜섬웨어 분석 보고서 image 38](../assets/donut/image-038.png)
 
 - **IV 데이터 덤프**: *y1*이 가리키는 주소의 메모리를 16바이트만큼 덤프하여 최종 IV를 확인한다.
   - db <y1\_배열의\_주소> L10
 
-![Donut 랜섬웨어 분석 보고서 image 39](../assets/06/image-039.png)
+![Donut 랜섬웨어 분석 보고서 image 39](../assets/donut/image-039.png)
 
 - **키 교차 검증**: *donut\_key* 문자열 객체의 주소를 이용해 실제 문자열 값을 확인하여 이전에 찾은 키와 일치하는지 검증한다.
   - !do <donut\_key\_문자열\_객체\_주소>
 
-![Donut 랜섬웨어 분석 보고서 image 40](../assets/06/image-040.png)
+![Donut 랜섬웨어 분석 보고서 image 40](../assets/donut/image-040.png)
 
 ### **6. 복호화 기술 분석 (Decryption Strategy)**
 
@@ -349,11 +349,11 @@ Donut 랜섬웨어는 암호화 핵심 요소를 노출하는 치명적 설계 �
 
 - **메모리 내 세션 키 추출**: 동적 분석 결과, 메모리 영역 내 *&pc\_key=* 접미사 뒤에 평문 상태로 존재하는 **32바이트 세션 키**를 식별하였다.
 
-![Donut 랜섬웨어 분석 보고서 image 41](../assets/06/image-041.png)
+![Donut 랜섬웨어 분석 보고서 image 41](../assets/donut/image-041.png)
 
 - **하드코딩된 IV 식별**: 바이너리 내에 고정된 초기화 벡터(IV) 배열 *y1*을 확인하였다.
 
-![Donut 랜섬웨어 분석 보고서 image 42](../assets/06/image-042.png)
+![Donut 랜섬웨어 분석 보고서 image 42](../assets/donut/image-042.png)
 
 ---
 
@@ -361,7 +361,7 @@ Donut 랜섬웨어는 암호화 핵심 요소를 노출하는 치명적 설계 �
 
 본 샘플은 AES-256-CBC 모드를 사용하며, 표준 복호화 로직에 따라 평문을 산출합니다.
 
-![Donut 랜섬웨어 분석 보고서 image 43](../assets/06/image-043.png)
+![Donut 랜섬웨어 분석 보고서 image 43](../assets/donut/image-043.png)
 
 1. **데이터 구조 해석**: 파일 최하단 1바이트에서 패딩 길이(*padding\_length*)를 읽고, 이를 제외한 데이터를 암호문(*ciphertext*)으로 분류합니다.
 2. **복호화 수행**: 확보된 세션 키(*K*)와 고정 IV를 적용하여 블록 단위 복호화를 진행합니다.
@@ -395,7 +395,7 @@ plaintext = decrypted_data[:-padding_length] if padding_length > 0 else decrypte
 2. **메모리 내 키 노출:** 암호화 세션 키를 생성한 직후 전역 변수 및 메모리 상에 평문(Plaintext) 문자열 형태로 상주시켜, 물리 메모리 포렌식에 매우 취약한 구조를 보인다.
 3. **결론:** 이러한 설계적 허점은 감염 직후 신속한 **메모리 덤프 확보**와 **바이너리 역공학**을 통해 공격자와의 접촉이나 금전적 대가 없이도 암호화된 데이터를 100% 복구할 수 있는 가능성을 시사한다. 단순하지만 체계적인 공격 흐름을 가진 만큼, 대응 주체의 초기 대응 속도가 피해 복구의 핵심이라 판단된다.
 
-![Donut 랜섬웨어 분석 보고서 image 44](../assets/06/image-044.svg)
+![Donut 랜섬웨어 분석 보고서 image 44](../assets/donut/image-044.svg)
 
 [그림] Donut 랜섬웨어 동작 흐름도 (Flowchart)
 

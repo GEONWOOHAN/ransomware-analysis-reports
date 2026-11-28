@@ -78,19 +78,19 @@ I/O 효율성을 극대화하기 위해 파일 크기에 따라 암호화 범위
 
 - 파일 암호화
 
-![Mamona 랜섬웨어 분석 보고서 image 1](../assets/09/image-001.png)
+![Mamona 랜섬웨어 분석 보고서 image 1](../assets/mamona/image-001.png)
 
 - Curve25519 키 교환 함수 (공유 비밀 생성)
 
-![Mamona 랜섬웨어 분석 보고서 image 2](../assets/09/image-002.png)
+![Mamona 랜섬웨어 분석 보고서 image 2](../assets/mamona/image-002.png)
 
 - SHA256 Hash 함수 (32바이트 마스터키 생성)
 
-![Mamona 랜섬웨어 분석 보고서 image 3](../assets/09/image-003.png)
+![Mamona 랜섬웨어 분석 보고서 image 3](../assets/mamona/image-003.png)
 
 - HC-128 내부 상태 배열 설정 (256-bit Key)
 
-![Mamona 랜섬웨어 분석 보고서 image 4](../assets/09/image-004.png)
+![Mamona 랜섬웨어 분석 보고서 image 4](../assets/mamona/image-004.png)
 
 ```
 state[1057..1064] ← Key (8 words)
@@ -101,27 +101,27 @@ state[1074]       ← IV 비트 길이  (256)
 
 - HC-128 내부 상태 배열 설정 (256-bit IV) 및 P/Q 테이블 초기화 (각 512워드)
 
-![Mamona 랜섬웨어 분석 보고서 image 5](../assets/09/image-005.png)
-![Mamona 랜섬웨어 분석 보고서 image 6](../assets/09/image-006.png)
+![Mamona 랜섬웨어 분석 보고서 image 5](../assets/mamona/image-005.png)
+![Mamona 랜섬웨어 분석 보고서 image 6](../assets/mamona/image-006.png)
 
 - HC-128 스트림 암호화 함수
 
-![Mamona 랜섬웨어 분석 보고서 image 7](../assets/09/image-007.png)
-![Mamona 랜섬웨어 분석 보고서 image 8](../assets/09/image-008.png)
+![Mamona 랜섬웨어 분석 보고서 image 7](../assets/mamona/image-007.png)
+![Mamona 랜섬웨어 분석 보고서 image 8](../assets/mamona/image-008.png)
 
 - HC-128 키스트림 생성
 
-![Mamona 랜섬웨어 분석 보고서 image 9](../assets/09/image-009.png)
-![Mamona 랜섬웨어 분석 보고서 image 10](../assets/09/image-010.png)
-![Mamona 랜섬웨어 분석 보고서 image 11](../assets/09/image-011.png)
-![Mamona 랜섬웨어 분석 보고서 image 12](../assets/09/image-012.png)
+![Mamona 랜섬웨어 분석 보고서 image 9](../assets/mamona/image-009.png)
+![Mamona 랜섬웨어 분석 보고서 image 10](../assets/mamona/image-010.png)
+![Mamona 랜섬웨어 분석 보고서 image 11](../assets/mamona/image-011.png)
+![Mamona 랜섬웨어 분석 보고서 image 12](../assets/mamona/image-012.png)
 
 - 파일 크기에 따른 암호화 방식
 
-![Mamona 랜섬웨어 분석 보고서 image 13](../assets/09/image-013.png)
-![Mamona 랜섬웨어 분석 보고서 image 14](../assets/09/image-014.png)
-![Mamona 랜섬웨어 분석 보고서 image 15](../assets/09/image-015.png)
-![Mamona 랜섬웨어 분석 보고서 image 16](../assets/09/image-016.png)
+![Mamona 랜섬웨어 분석 보고서 image 13](../assets/mamona/image-013.png)
+![Mamona 랜섬웨어 분석 보고서 image 14](../assets/mamona/image-014.png)
+![Mamona 랜섬웨어 분석 보고서 image 15](../assets/mamona/image-015.png)
+![Mamona 랜섬웨어 분석 보고서 image 16](../assets/mamona/image-016.png)
 
 |  |  |  |
 | --- | --- | --- |
@@ -186,7 +186,7 @@ def decrypt_hc128(cipher, key_hex, iv_hex):
 3. **암호화 :** 커스텀 HC-128 엔진 가동, 파일 크기별 스트라이핑 정책 적용.
 4. **완료** **:** 확장자 변경(**.HAes** / **.crypt**) 및 결과 저장.
 
-![Mamona 랜섬웨어 분석 보고서 image 17](../assets/09/image-017.svg)
+![Mamona 랜섬웨어 분석 보고서 image 17](../assets/mamona/image-017.svg)
 
 ---
 

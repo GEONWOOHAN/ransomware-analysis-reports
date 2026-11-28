@@ -205,44 +205,44 @@ DevMan의 파일 암호화 프로세스는 다음과 같습니다:
 
 - RSA-4096 공개키 임포트
 
-![Devman 랜섬웨어 분석 보고서 image 1](../assets/12/image-001.png)
+![Devman 랜섬웨어 분석 보고서 image 1](../assets/devman/image-001.png)
 
 - pbData (RSA1 시그니처)
 
-![Devman 랜섬웨어 분석 보고서 image 2](../assets/12/image-002.png)
+![Devman 랜섬웨어 분석 보고서 image 2](../assets/devman/image-002.png)
 
 - 5MB 작업 버퍼 할당
 
-![Devman 랜섬웨어 분석 보고서 image 3](../assets/12/image-003.png)
+![Devman 랜섬웨어 분석 보고서 image 3](../assets/devman/image-003.png)
 
 - 크리티컬 섹션 동기화 (5초 대기)
 
-![Devman 랜섬웨어 분석 보고서 image 4](../assets/12/image-004.png)
+![Devman 랜섬웨어 분석 보고서 image 4](../assets/devman/image-004.png)
 
 **CSP(암호화 컨텍스트) 획득 시도**
 
-![Devman 랜섬웨어 분석 보고서 image 5](../assets/12/image-005.png)
-![Devman 랜섬웨어 분석 보고서 image 6](../assets/12/image-006.png)
-![Devman 랜섬웨어 분석 보고서 image 7](../assets/12/image-007.png)
-![Devman 랜섬웨어 분석 보고서 image 8](../assets/12/image-008.png)
+![Devman 랜섬웨어 분석 보고서 image 5](../assets/devman/image-005.png)
+![Devman 랜섬웨어 분석 보고서 image 6](../assets/devman/image-006.png)
+![Devman 랜섬웨어 분석 보고서 image 7](../assets/devman/image-007.png)
+![Devman 랜섬웨어 분석 보고서 image 8](../assets/devman/image-008.png)
 
 **디렉터리 스캔**
 
 - 파일 검색
 
-![Devman 랜섬웨어 분석 보고서 image 9](../assets/12/image-009.png)
+![Devman 랜섬웨어 분석 보고서 image 9](../assets/devman/image-009.png)
 
 - 디렉터리 건너뛰기 (”.”, “..”, 리파스 포인트)
 
-![Devman 랜섬웨어 분석 보고서 image 10](../assets/12/image-010.png)
+![Devman 랜섬웨어 분석 보고서 image 10](../assets/devman/image-010.png)
 
 - 디렉터리 화이트/블랙리스트 체크 (목록 난독화 → 런타임 시, 복호화)
 
-![Devman 랜섬웨어 분석 보고서 image 11](../assets/12/image-011.png)
+![Devman 랜섬웨어 분석 보고서 image 11](../assets/devman/image-011.png)
 
 - 파일 확장자 화이트/블랙리스트 체크 (목록 난독화 → 런타임 시, 복호화)
 
-![Devman 랜섬웨어 분석 보고서 image 12](../assets/12/image-012.png)
+![Devman 랜섬웨어 분석 보고서 image 12](../assets/devman/image-012.png)
 
 **암호화 전략 선택**
 
@@ -250,86 +250,86 @@ DevMan의 파일 암호화 프로세스는 다음과 같습니다:
 
 - ChaCha 키 생성 (32바이트)
 
-![Devman 랜섬웨어 분석 보고서 image 13](../assets/12/image-013.png)
+![Devman 랜섬웨어 분석 보고서 image 13](../assets/devman/image-013.png)
 
 - Nonce 생성 (8바이트)
 
-![Devman 랜섬웨어 분석 보고서 image 14](../assets/12/image-014.png)
+![Devman 랜섬웨어 분석 보고서 image 14](../assets/devman/image-014.png)
 
 - ChaCha 상수 설정
 
-![Devman 랜섬웨어 분석 보고서 image 15](../assets/12/image-015.png)
+![Devman 랜섬웨어 분석 보고서 image 15](../assets/devman/image-015.png)
 
 - 카운터 초기화
 
-![Devman 랜섬웨어 분석 보고서 image 16](../assets/12/image-016.png)
+![Devman 랜섬웨어 분석 보고서 image 16](../assets/devman/image-016.png)
 
 - 파일명 메타데이터 저장
 
-![Devman 랜섬웨어 분석 보고서 image 17](../assets/12/image-017.png)
+![Devman 랜섬웨어 분석 보고서 image 17](../assets/devman/image-017.png)
 
 - RSA 공개키로 메타데이터 암호화
 
-![Devman 랜섬웨어 분석 보고서 image 18](../assets/12/image-018.png)
+![Devman 랜섬웨어 분석 보고서 image 18](../assets/devman/image-018.png)
 
 **2. 파일 열기**
 
-![Devman 랜섬웨어 분석 보고서 image 19](../assets/12/image-019.png)
+![Devman 랜섬웨어 분석 보고서 image 19](../assets/devman/image-019.png)
 
 **3. 시스템 파일 제외 (목록은 난독화 → 런타임 복호화)**
 
-![Devman 랜섬웨어 분석 보고서 image 20](../assets/12/image-020.png)
+![Devman 랜섬웨어 분석 보고서 image 20](../assets/devman/image-020.png)
 
 **4. 파일 크기 읽기 및 암호화 전략 선택 시작**
 
-![Devman 랜섬웨어 분석 보고서 image 21](../assets/12/image-021.png)
-![Devman 랜섬웨어 분석 보고서 image 22](../assets/12/image-022.png)
-![Devman 랜섬웨어 분석 보고서 image 23](../assets/12/image-023.png)
-![Devman 랜섬웨어 분석 보고서 image 24](../assets/12/image-024.png)
+![Devman 랜섬웨어 분석 보고서 image 21](../assets/devman/image-021.png)
+![Devman 랜섬웨어 분석 보고서 image 22](../assets/devman/image-022.png)
+![Devman 랜섬웨어 분석 보고서 image 23](../assets/devman/image-023.png)
+![Devman 랜섬웨어 분석 보고서 image 24](../assets/devman/image-024.png)
 
 - 전체 파일 암호화 (작은 파일, 특수 파일(.dll/.exe))
 
-![Devman 랜섬웨어 분석 보고서 image 25](../assets/12/image-025.png)
+![Devman 랜섬웨어 분석 보고서 image 25](../assets/devman/image-025.png)
 
 - 부분 암호화 (중간 파일)
 
-![Devman 랜섬웨어 분석 보고서 image 26](../assets/12/image-026.png)
+![Devman 랜섬웨어 분석 보고서 image 26](../assets/devman/image-026.png)
 
 - Stride 암호화 (큰 파일)
 
-![Devman 랜섬웨어 분석 보고서 image 27](../assets/12/image-027.png)
-![Devman 랜섬웨어 분석 보고서 image 28](../assets/12/image-028.png)
+![Devman 랜섬웨어 분석 보고서 image 27](../assets/devman/image-027.png)
+![Devman 랜섬웨어 분석 보고서 image 28](../assets/devman/image-028.png)
 
 - 암호화된 데이터 쓰기
 
-![Devman 랜섬웨어 분석 보고서 image 29](../assets/12/image-029.png)
+![Devman 랜섬웨어 분석 보고서 image 29](../assets/devman/image-029.png)
 
 **5. 파일명  변경 (.infected 확장자 추가)**
 
-![Devman 랜섬웨어 분석 보고서 image 30](../assets/12/image-030.png)
-![Devman 랜섬웨어 분석 보고서 image 31](../assets/12/image-031.png)
+![Devman 랜섬웨어 분석 보고서 image 30](../assets/devman/image-030.png)
+![Devman 랜섬웨어 분석 보고서 image 31](../assets/devman/image-031.png)
 
 **6. 키/IV 초기화**
 
-![Devman 랜섬웨어 분석 보고서 image 32](../assets/12/image-032.png)
+![Devman 랜섬웨어 분석 보고서 image 32](../assets/devman/image-032.png)
 
 **파일 암호화 (ChaCha8 + RSA 메타데이터)**
 
 - ChaCha8 상태 초기화
 
-![Devman 랜섬웨어 분석 보고서 image 33](../assets/12/image-033.png)
+![Devman 랜섬웨어 분석 보고서 image 33](../assets/devman/image-033.png)
 
 - ChaCha8 암호화 (4회 반복)
 
-![Devman 랜섬웨어 분석 보고서 image 34](../assets/12/image-034.png)
+![Devman 랜섬웨어 분석 보고서 image 34](../assets/devman/image-034.png)
 
 - 카운터 증가 (64바이트 블록 단위)
 
-![Devman 랜섬웨어 분석 보고서 image 35](../assets/12/image-035.png)
+![Devman 랜섬웨어 분석 보고서 image 35](../assets/devman/image-035.png)
 
 - 암호화된 데이터 쓰기
 
-![Devman 랜섬웨어 분석 보고서 image 36](../assets/12/image-036.png)
+![Devman 랜섬웨어 분석 보고서 image 36](../assets/devman/image-036.png)
 
 ### **5. 복호화 기술 분석 (Decryption Strategy)**
 

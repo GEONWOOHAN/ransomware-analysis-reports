@@ -154,26 +154,26 @@ WriteFile (암호화된 데이터 쓰기)
 
 - 멀티스레드 암호화 (CreateThread)
 
-![DragonForce 랜섬웨어 분석 보고서 image 1](../assets/11/image-001.png)
+![DragonForce 랜섬웨어 분석 보고서 image 1](../assets/dragonforce/image-001.png)
 
 - 작업자 스레드 함수 (암호화)
 
-![DragonForce 랜섬웨어 분석 보고서 image 2](../assets/11/image-002.png)
-![DragonForce 랜섬웨어 분석 보고서 image 3](../assets/11/image-003.png)
+![DragonForce 랜섬웨어 분석 보고서 image 2](../assets/dragonforce/image-002.png)
+![DragonForce 랜섬웨어 분석 보고서 image 3](../assets/dragonforce/image-003.png)
 
 - pbData (RSA1 시그니처)
 
-![DragonForce 랜섬웨어 분석 보고서 image 4](../assets/11/image-004.png)
+![DragonForce 랜섬웨어 분석 보고서 image 4](../assets/dragonforce/image-004.png)
 
 - 파일 암호화 실행 함수
 
-![DragonForce 랜섬웨어 분석 보고서 image 5](../assets/11/image-005.png)
-![DragonForce 랜섬웨어 분석 보고서 image 6](../assets/11/image-006.png)
-![DragonForce 랜섬웨어 분석 보고서 image 7](../assets/11/image-007.png)
-![DragonForce 랜섬웨어 분석 보고서 image 8](../assets/11/image-008.png)
-![DragonForce 랜섬웨어 분석 보고서 image 9](../assets/11/image-009.png)
-![DragonForce 랜섬웨어 분석 보고서 image 10](../assets/11/image-010.png)
-![DragonForce 랜섬웨어 분석 보고서 image 11](../assets/11/image-011.png)
+![DragonForce 랜섬웨어 분석 보고서 image 5](../assets/dragonforce/image-005.png)
+![DragonForce 랜섬웨어 분석 보고서 image 6](../assets/dragonforce/image-006.png)
+![DragonForce 랜섬웨어 분석 보고서 image 7](../assets/dragonforce/image-007.png)
+![DragonForce 랜섬웨어 분석 보고서 image 8](../assets/dragonforce/image-008.png)
+![DragonForce 랜섬웨어 분석 보고서 image 9](../assets/dragonforce/image-009.png)
+![DragonForce 랜섬웨어 분석 보고서 image 10](../assets/dragonforce/image-010.png)
+![DragonForce 랜섬웨어 분석 보고서 image 11](../assets/dragonforce/image-011.png)
 
 ```
 스레드 시작
@@ -220,11 +220,11 @@ RSA 공개키 임포트 (CryptImportKey)
 
 - 랜덤 키/Nonce 생성 (CryptGenRandom)
 
-![DragonForce 랜섬웨어 분석 보고서 image 12](../assets/11/image-012.png)
+![DragonForce 랜섬웨어 분석 보고서 image 12](../assets/dragonforce/image-012.png)
 
 - ChaCha State 초기화
 
-![DragonForce 랜섬웨어 분석 보고서 image 13](../assets/11/image-013.png)
+![DragonForce 랜섬웨어 분석 보고서 image 13](../assets/dragonforce/image-013.png)
 
 **ChaCha8 블록 암호화**
 
@@ -259,7 +259,7 @@ Quarter Round (a, b, c, d):
     c += d; b ^= c; b <<<= 7;
 ```
 
-![DragonForce 랜섬웨어 분석 보고서 image 14](../assets/11/image-014.png)
+![DragonForce 랜섬웨어 분석 보고서 image 14](../assets/dragonforce/image-014.png)
 
 **3. XOR 암호화 및 카운터 증가**
 
@@ -275,59 +275,59 @@ for (i = 0; i < block_size; i++) {
 counter++;
 ```
 
-![DragonForce 랜섬웨어 분석 보고서 image 15](../assets/11/image-015.png)
+![DragonForce 랜섬웨어 분석 보고서 image 15](../assets/dragonforce/image-015.png)
 
 **메타데이터 생성 및 RSA 암호화**
 
 - 메타데이터 구조체 생성
 
-![DragonForce 랜섬웨어 분석 보고서 image 16](../assets/11/image-016.png)
+![DragonForce 랜섬웨어 분석 보고서 image 16](../assets/dragonforce/image-016.png)
 
 - RSA 공개키로 메타데이터 암호화
 
-![DragonForce 랜섬웨어 분석 보고서 image 17](../assets/11/image-017.png)
+![DragonForce 랜섬웨어 분석 보고서 image 17](../assets/dragonforce/image-017.png)
 
 - 암호화된 메타데이터를 파일 footer에 기록
 
-![DragonForce 랜섬웨어 분석 보고서 image 18](../assets/11/image-018.png)
+![DragonForce 랜섬웨어 분석 보고서 image 18](../assets/dragonforce/image-018.png)
 
 **파일 처리 전체 흐름**
 
 - 파일 열기 및 크기 확인
 
-![DragonForce 랜섬웨어 분석 보고서 image 19](../assets/11/image-019.png)
-![DragonForce 랜섬웨어 분석 보고서 image 20](../assets/11/image-020.png)
+![DragonForce 랜섬웨어 분석 보고서 image 19](../assets/dragonforce/image-019.png)
+![DragonForce 랜섬웨어 분석 보고서 image 20](../assets/dragonforce/image-020.png)
 
 - 암호화 전략 선택
 
-![DragonForce 랜섬웨어 분석 보고서 image 21](../assets/11/image-021.png)
-![DragonForce 랜섬웨어 분석 보고서 image 22](../assets/11/image-022.png)
-![DragonForce 랜섬웨어 분석 보고서 image 23](../assets/11/image-023.png)
+![DragonForce 랜섬웨어 분석 보고서 image 21](../assets/dragonforce/image-021.png)
+![DragonForce 랜섬웨어 분석 보고서 image 22](../assets/dragonforce/image-022.png)
+![DragonForce 랜섬웨어 분석 보고서 image 23](../assets/dragonforce/image-023.png)
 
 - 전체 암호화 (작은 파일)
 
-![DragonForce 랜섬웨어 분석 보고서 image 24](../assets/11/image-024.png)
+![DragonForce 랜섬웨어 분석 보고서 image 24](../assets/dragonforce/image-024.png)
 
 - 헤더만 암호화 (중간 크기 파일)
 
-![DragonForce 랜섬웨어 분석 보고서 image 25](../assets/11/image-025.png)
-![DragonForce 랜섬웨어 분석 보고서 image 26](../assets/11/image-026.png)
+![DragonForce 랜섬웨어 분석 보고서 image 25](../assets/dragonforce/image-025.png)
+![DragonForce 랜섬웨어 분석 보고서 image 26](../assets/dragonforce/image-026.png)
 
 - 청크 단위 선택 암호화 (큰 파일)
 
-![DragonForce 랜섬웨어 분석 보고서 image 27](../assets/11/image-027.png)
-![DragonForce 랜섬웨어 분석 보고서 image 28](../assets/11/image-028.png)
+![DragonForce 랜섬웨어 분석 보고서 image 27](../assets/dragonforce/image-027.png)
+![DragonForce 랜섬웨어 분석 보고서 image 28](../assets/dragonforce/image-028.png)
 
 - 암호화된 데이터 파일에 쓰기
 
-![DragonForce 랜섬웨어 분석 보고서 image 29](../assets/11/image-029.png)
+![DragonForce 랜섬웨어 분석 보고서 image 29](../assets/dragonforce/image-029.png)
 
 - 파일명 변경 (.dragonforce\_encrypted 추가)
 
-![DragonForce 랜섬웨어 분석 보고서 image 30](../assets/11/image-030.png)
-![DragonForce 랜섬웨어 분석 보고서 image 31](../assets/11/image-031.png)
-![DragonForce 랜섬웨어 분석 보고서 image 32](../assets/11/image-032.png)
-![DragonForce 랜섬웨어 분석 보고서 image 33](../assets/11/image-033.png)
+![DragonForce 랜섬웨어 분석 보고서 image 30](../assets/dragonforce/image-030.png)
+![DragonForce 랜섬웨어 분석 보고서 image 31](../assets/dragonforce/image-031.png)
+![DragonForce 랜섬웨어 분석 보고서 image 32](../assets/dragonforce/image-032.png)
+![DragonForce 랜섬웨어 분석 보고서 image 33](../assets/dragonforce/image-033.png)
 
 ```
 [파일 처리 과정]
@@ -364,7 +364,7 @@ counter++;
 
 **함수 호출 관계도 (Call Graph)**
 
-![DragonForce 랜섬웨어 분석 보고서 image 34](../assets/11/image-034.svg)
+![DragonForce 랜섬웨어 분석 보고서 image 34](../assets/dragonforce/image-034.svg)
 
 ### **5. 복호화 기술 분석 (Decryption Strategy)**
 

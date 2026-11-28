@@ -137,10 +137,10 @@ Footer 추가 (RSA 암호화된 키/논스)
 
 - 명령줄 인자
 
-![Akira 랜섬웨어 분석 보고서 image 1](../assets/13/image-001.png)
-![Akira 랜섬웨어 분석 보고서 image 2](../assets/13/image-002.png)
-![Akira 랜섬웨어 분석 보고서 image 3](../assets/13/image-003.png)
-![Akira 랜섬웨어 분석 보고서 image 4](../assets/13/image-004.png)
+![Akira 랜섬웨어 분석 보고서 image 1](../assets/akira/image-001.png)
+![Akira 랜섬웨어 분석 보고서 image 2](../assets/akira/image-002.png)
+![Akira 랜섬웨어 분석 보고서 image 3](../assets/akira/image-003.png)
+![Akira 랜섬웨어 분석 보고서 image 4](../assets/akira/image-004.png)
 
 ```
 --encryption_path: 암호화 대상 경로
@@ -151,40 +151,40 @@ Footer 추가 (RSA 암호화된 키/논스)
 
 - 파일 목록 수집
 
-![Akira 랜섬웨어 분석 보고서 image 5](../assets/13/image-005.png)
-![Akira 랜섬웨어 분석 보고서 image 6](../assets/13/image-006.png)
-![Akira 랜섬웨어 분석 보고서 image 7](../assets/13/image-007.png)
+![Akira 랜섬웨어 분석 보고서 image 5](../assets/akira/image-005.png)
+![Akira 랜섬웨어 분석 보고서 image 6](../assets/akira/image-006.png)
+![Akira 랜섬웨어 분석 보고서 image 7](../assets/akira/image-007.png)
 
 - RSA 공개키 로드 (Microsoft Enhanced RSA and AES Provider)
 
-![Akira 랜섬웨어 분석 보고서 image 8](../assets/13/image-008.png)
+![Akira 랜섬웨어 분석 보고서 image 8](../assets/akira/image-008.png)
 
 - 스레드 풀 생성 (CPU 코어 수)
 
-![Akira 랜섬웨어 분석 보고서 image 9](../assets/13/image-009.png)
-![Akira 랜섬웨어 분석 보고서 image 10](../assets/13/image-010.png)
+![Akira 랜섬웨어 분석 보고서 image 9](../assets/akira/image-009.png)
+![Akira 랜섬웨어 분석 보고서 image 10](../assets/akira/image-010.png)
 
 - 파일 목록 순회
 
-![Akira 랜섬웨어 분석 보고서 image 11](../assets/13/image-011.png)
+![Akira 랜섬웨어 분석 보고서 image 11](../assets/akira/image-011.png)
 
 - 암호화 함수 호출 (경로, RSA키, 암호화 비율, 네트워크 공유 플래그)
 
-![Akira 랜섬웨어 분석 보고서 image 12](../assets/13/image-012.png)
-![Akira 랜섬웨어 분석 보고서 image 13](../assets/13/image-013.png)
-![Akira 랜섬웨어 분석 보고서 image 14](../assets/13/image-014.png)
-![Akira 랜섬웨어 분석 보고서 image 15](../assets/13/image-015.png)
-![Akira 랜섬웨어 분석 보고서 image 16](../assets/13/image-016.png)
-![Akira 랜섬웨어 분석 보고서 image 17](../assets/13/image-017.png)
-![Akira 랜섬웨어 분석 보고서 image 18](../assets/13/image-018.png)
+![Akira 랜섬웨어 분석 보고서 image 12](../assets/akira/image-012.png)
+![Akira 랜섬웨어 분석 보고서 image 13](../assets/akira/image-013.png)
+![Akira 랜섬웨어 분석 보고서 image 14](../assets/akira/image-014.png)
+![Akira 랜섬웨어 분석 보고서 image 15](../assets/akira/image-015.png)
+![Akira 랜섬웨어 분석 보고서 image 16](../assets/akira/image-016.png)
+![Akira 랜섬웨어 분석 보고서 image 17](../assets/akira/image-017.png)
+![Akira 랜섬웨어 분석 보고서 image 18](../assets/akira/image-018.png)
 
 - 암호화 작업 완료 대기
 
-![Akira 랜섬웨어 분석 보고서 image 19](../assets/13/image-019.png)
+![Akira 랜섬웨어 분석 보고서 image 19](../assets/akira/image-019.png)
 
 - 소요 시간 출력
 
-![Akira 랜섬웨어 분석 보고서 image 20](../assets/13/image-020.png)
+![Akira 랜섬웨어 분석 보고서 image 20](../assets/akira/image-020.png)
 
 **메인 암호화 State Machine**
 
@@ -192,62 +192,62 @@ Footer 추가 (RSA 암호화된 키/논스)
 
 - CryptGenRandom 키/논스 생성
 
-![Akira 랜섬웨어 분석 보고서 image 21](../assets/13/image-021.png)
+![Akira 랜섬웨어 분석 보고서 image 21](../assets/akira/image-021.png)
 
 - ChaCha State 초기화
 
-![Akira 랜섬웨어 분석 보고서 image 22](../assets/13/image-022.png)
+![Akira 랜섬웨어 분석 보고서 image 22](../assets/akira/image-022.png)
 
 - 파일 열기
 
-![Akira 랜섬웨어 분석 보고서 image 23](../assets/13/image-023.png)
+![Akira 랜섬웨어 분석 보고서 image 23](../assets/akira/image-023.png)
 
 - 파일 크기 확인
 
-![Akira 랜섬웨어 분석 보고서 image 24](../assets/13/image-024.png)
+![Akira 랜섬웨어 분석 보고서 image 24](../assets/akira/image-024.png)
 
 **암호화 모드 결정 (≤ 2MB → 전체 암호화 / > 2MB → 절반만 암호화)**
 
-![Akira 랜섬웨어 분석 보고서 image 25](../assets/13/image-025.png)
+![Akira 랜섬웨어 분석 보고서 image 25](../assets/akira/image-025.png)
 
 - 전체 암호화 (≤ 2MB)
 
-![Akira 랜섬웨어 분석 보고서 image 26](../assets/13/image-026.png)
-![Akira 랜섬웨어 분석 보고서 image 27](../assets/13/image-027.png)
-![Akira 랜섬웨어 분석 보고서 image 28](../assets/13/image-028.png)
-![Akira 랜섬웨어 분석 보고서 image 29](../assets/13/image-029.png)
+![Akira 랜섬웨어 분석 보고서 image 26](../assets/akira/image-026.png)
+![Akira 랜섬웨어 분석 보고서 image 27](../assets/akira/image-027.png)
+![Akira 랜섬웨어 분석 보고서 image 28](../assets/akira/image-028.png)
+![Akira 랜섬웨어 분석 보고서 image 29](../assets/akira/image-029.png)
 
 - 스팟 암호화
 
-![Akira 랜섬웨어 분석 보고서 image 30](../assets/13/image-030.png)
-![Akira 랜섬웨어 분석 보고서 image 31](../assets/13/image-031.png)
-![Akira 랜섬웨어 분석 보고서 image 32](../assets/13/image-032.png)
-![Akira 랜섬웨어 분석 보고서 image 33](../assets/13/image-033.png)
+![Akira 랜섬웨어 분석 보고서 image 30](../assets/akira/image-030.png)
+![Akira 랜섬웨어 분석 보고서 image 31](../assets/akira/image-031.png)
+![Akira 랜섬웨어 분석 보고서 image 32](../assets/akira/image-032.png)
+![Akira 랜섬웨어 분석 보고서 image 33](../assets/akira/image-033.png)
 
 - 절반 암호화 (> 2MB)
 
-![Akira 랜섬웨어 분석 보고서 image 34](../assets/13/image-034.png)
-![Akira 랜섬웨어 분석 보고서 image 35](../assets/13/image-035.png)
-![Akira 랜섬웨어 분석 보고서 image 36](../assets/13/image-036.png)
-![Akira 랜섬웨어 분석 보고서 image 37](../assets/13/image-037.png)
+![Akira 랜섬웨어 분석 보고서 image 34](../assets/akira/image-034.png)
+![Akira 랜섬웨어 분석 보고서 image 35](../assets/akira/image-035.png)
+![Akira 랜섬웨어 분석 보고서 image 36](../assets/akira/image-036.png)
+![Akira 랜섬웨어 분석 보고서 image 37](../assets/akira/image-037.png)
 
 - ChaCha8 암호화
 
-![Akira 랜섬웨어 분석 보고서 image 38](../assets/13/image-038.png)
-![Akira 랜섬웨어 분석 보고서 image 39](../assets/13/image-039.png)
-![Akira 랜섬웨어 분석 보고서 image 40](../assets/13/image-040.png)
-![Akira 랜섬웨어 분석 보고서 image 41](../assets/13/image-041.png)
-![Akira 랜섬웨어 분석 보고서 image 42](../assets/13/image-042.png)
-![Akira 랜섬웨어 분석 보고서 image 43](../assets/13/image-043.png)
-![Akira 랜섬웨어 분석 보고서 image 44](../assets/13/image-044.png)
+![Akira 랜섬웨어 분석 보고서 image 38](../assets/akira/image-038.png)
+![Akira 랜섬웨어 분석 보고서 image 39](../assets/akira/image-039.png)
+![Akira 랜섬웨어 분석 보고서 image 40](../assets/akira/image-040.png)
+![Akira 랜섬웨어 분석 보고서 image 41](../assets/akira/image-041.png)
+![Akira 랜섬웨어 분석 보고서 image 42](../assets/akira/image-042.png)
+![Akira 랜섬웨어 분석 보고서 image 43](../assets/akira/image-043.png)
+![Akira 랜섬웨어 분석 보고서 image 44](../assets/akira/image-044.png)
 
 - Footer 작성 (1바이트 플래그 + 4바이트 크기 + RSA 암호화된 키/Nonce)
 
-![Akira 랜섬웨어 분석 보고서 image 45](../assets/13/image-045.png)
+![Akira 랜섬웨어 분석 보고서 image 45](../assets/akira/image-045.png)
 
 - 파일명 변경 (.akira 확장자 추가)
 
-![Akira 랜섬웨어 분석 보고서 image 46](../assets/13/image-046.png)
+![Akira 랜섬웨어 분석 보고서 image 46](../assets/akira/image-046.png)
 
 ### **5. 복호화 기술 분석 (Decryption Strategy)**
 

@@ -29,19 +29,19 @@
 
 #### **4.1.1 IOCP 작업 큐를 초기화 및 처리**
 
-![[그림 1] IOCP 작업 대기 및 처리 (sub_140006D40)](../assets/01/image-001.png)
+![[그림 1] IOCP 작업 대기 및 처리 (sub_140006D40)](../assets/sinobi/image-001.png)
 
 #### **4.1.2 상태 머신 기반 암호화 프로세스**
 
-![[그림 2] State 0: 파일 읽기 준비 및 초기화 (sub_140006D40)](../assets/01/image-002.png)
-![[그림 3] State 1: 파일 데이터 읽기 완료 후 암호화 준비 (sub_140006D40)](../assets/01/image-003.png)
-![[그림 4] State 2: 암호화 블록 쓰기 완료 처리 및 헤더 추가 (sub_140006D40)](../assets/01/image-004.png)
-![[그림 5] State 3: 암호화된 데이터 검증(SINOBI 시그니처 확인) (sub_140006D40)](../assets/01/image-005.png)
-![[그림 6] State 4: 쓰기 작업 완료 확인 (sub_140006D40)](../assets/01/image-006.png)
-![[그림 7] State 5: 파일 타임스템프 복원 및 정리 (sub_140006D40)](../assets/01/image-007.png)
+![[그림 2] State 0: 파일 읽기 준비 및 초기화 (sub_140006D40)](../assets/sinobi/image-002.png)
+![[그림 3] State 1: 파일 데이터 읽기 완료 후 암호화 준비 (sub_140006D40)](../assets/sinobi/image-003.png)
+![[그림 4] State 2: 암호화 블록 쓰기 완료 처리 및 헤더 추가 (sub_140006D40)](../assets/sinobi/image-004.png)
+![[그림 5] State 3: 암호화된 데이터 검증(SINOBI 시그니처 확인) (sub_140006D40)](../assets/sinobi/image-005.png)
+![[그림 6] State 4: 쓰기 작업 완료 확인 (sub_140006D40)](../assets/sinobi/image-006.png)
+![[그림 7] State 5: 파일 타임스템프 복원 및 정리 (sub_140006D40)](../assets/sinobi/image-007.png)
 
-![[그림 8] State 6: 에러 처리 및 리소스 해제 (sub_140006D40)](../assets/01/image-008.png)
-![[그림 9] State 7: 정상 종료 (sub_140006D40)](../assets/01/image-009.png)
+![[그림 8] State 6: 에러 처리 및 리소스 해제 (sub_140006D40)](../assets/sinobi/image-008.png)
+![[그림 9] State 7: 정상 종료 (sub_140006D40)](../assets/sinobi/image-009.png)
 
 #### **4.1.3 암호화 수행 부분**
 
@@ -49,23 +49,23 @@
   - ( 평문 ⊕ 키스트림 = 암호문은 CTR 모드의 핵심 )
 - 또한 IV 를 Little-endian 방식으로 마지막 바이트부터 1씩 증가하는 방식으로 Counter 처럼 사용하는것을 확인했다.
 
-![[그림 10] 파일 암호화 부분 (sub_140006D40)](../assets/01/image-010.png)
+![[그림 10] 파일 암호화 부분 (sub_140006D40)](../assets/sinobi/image-010.png)
 
 #### 4.1.4 암호화 알고리즘
 
 - sub\_14001400에서 S-Box, ShiftRows, MixColumns, AddRoundKey, 10 Round를 통해AES-128 블록 암호 구현된 것을 확인할 수 있었다.
 
-![[그림 11] AES S-Box 치환 (sub_140001400)](../assets/01/image-011.png)
-![[그림 12] byte_14002B770 S-Box (sub_140001400)](../assets/01/image-012.png)
+![[그림 11] AES S-Box 치환 (sub_140001400)](../assets/sinobi/image-011.png)
+![[그림 12] byte_14002B770 S-Box (sub_140001400)](../assets/sinobi/image-012.png)
 
 - ShifitRows(4×4 상태 행렬(State Matrix)의 각 행을 왼쪽으로 순환 시프트(circular left shift))를 하며 if(i == 10)에서 10번 라운드를 도는 것을 확인 함(AES -128임을 확인 가능)
 
-![[그림 13] ShifitRows_4×4 상태 행렬 (sub_140001400)](../assets/01/image-013.png)
+![[그림 13] ShifitRows_4×4 상태 행렬 (sub_140001400)](../assets/sinobi/image-013.png)
 
 - AES MixColumns의 핵심 Galois Field 연산을 확인
 
-![SINOBI 랜섬웨어 암호화 및 복호화 기술 분석 보고서 image 14](../assets/01/image-014.png)
-![[그림 14] MixColumns (sub_140001400)](../assets/01/image-015.png)
+![SINOBI 랜섬웨어 암호화 및 복호화 기술 분석 보고서 image 14](../assets/sinobi/image-014.png)
+![[그림 14] MixColumns (sub_140001400)](../assets/sinobi/image-015.png)
 
 #### 4.1.5 **파일 암호화 시작**
 
@@ -73,8 +73,8 @@
 - 하드코딩된 공격자 공개키 로드하고 sub\_140009030 함수를 이용해 피해자의 임시 개인키와 임시 공개키를 생성하여 ECDH 공유 비밀을 생성하고 SHA-512를 통해 64byte인 공유 비밀과 피해자의 공개키를 생성한다.
 - SHA-512 해시의 첫 16bytes를 AES 키로 사용하고 해시의 다음 16byte를 Nonce로 사용하는 것을 확인 할 수 있었다.
 
-![[그림 15] 파일 열기 및 검증 (sub_140007150)](../assets/01/image-016.png)
-![[그림 16] 공격자의 공개키 및 키 생성 함수 (sub_140007150)](../assets/01/image-017.png)
+![[그림 15] 파일 열기 및 검증 (sub_140007150)](../assets/sinobi/image-016.png)
+![[그림 16] 공격자의 공개키 및 키 생성 함수 (sub_140007150)](../assets/sinobi/image-017.png)
 
 - sub\_140007150 암호화 헤더 구조
 
@@ -97,13 +97,13 @@
 - **CryptGenRandom(32byte) → Curve25519 클램핑(32byte) → ECDH 공유 비밀 생성(32byte)** **→ SHA-512(64byte) → AES Key(16byte) / Nonce(16byte)**
 - 암호화 된 파일을 통한 KDF 검증의 경우 **부록 7.1**을 참고
 
-![[그림 17] 피해자의 초기 개인키 생성(sub_140009030)](../assets/01/image-018.png)
-![[그림 18] 키 가공 과정(sub_140009030)](../assets/01/image-019.png)
-![[그림 19] SHA512 초기 상수H0 ~ H7 확인 (sub_140009030)](../assets/01/image-020.png)
+![[그림 17] 피해자의 초기 개인키 생성(sub_140009030)](../assets/sinobi/image-018.png)
+![[그림 18] 키 가공 과정(sub_140009030)](../assets/sinobi/image-019.png)
+![[그림 19] SHA512 초기 상수H0 ~ H7 확인 (sub_140009030)](../assets/sinobi/image-020.png)
 
 #### **4.1.7 파일 암호화 최종 흐름도**
 
-![[그림 20] SINOBI 랜섬웨어 암호화 흐름도](../assets/01/image-021.png)
+![[그림 20] SINOBI 랜섬웨어 암호화 흐름도](../assets/sinobi/image-021.png)
 
 ### **5. 복호화 기술 분석**
 
@@ -172,7 +172,7 @@ for offset in offsets:  # default (0, 116)
 
 #### **6.1 암호화 워크플로우 요약**
 
-![SINOBI 랜섬웨어 암호화 및 복호화 기술 분석 보고서 image 22](../assets/01/image-022.png)
+![SINOBI 랜섬웨어 암호화 및 복호화 기술 분석 보고서 image 22](../assets/sinobi/image-022.png)
 
 - 분석된 전체 암호화 과정은 위 도식과 같이 파일 Read부터 Encrypted File(암호화)까지 순차적으로 진행되며, 각 단계별 상세 동자은 다음과 같다.
   - Step 1. **대상 파일 선별 및 준비** 암호화할 파일을 열고 읽기 전용 속성 제거하여 읽기/쓰기 권한으로 핸들을 확보하고 파일 크기를 확인하여 빈 파일은 암호화를 제외한다.
@@ -199,7 +199,7 @@ for offset in offsets:  # default (0, 116)
 - IV(SHA256 중 두번째 16바이트): EBE2333307178C0E389D52EF9F28DB31
 - AES-128-CTR 모드로 키스트림 생성 시 일치 확인
 
-![SINOBI 랜섬웨어 암호화 및 복호화 기술 분석 보고서 image 23](../assets/01/image-023.png)
+![SINOBI 랜섬웨어 암호화 및 복호화 기술 분석 보고서 image 23](../assets/sinobi/image-023.png)
 
 - 키 스트림 생성 코드(첫 블럭만)
 

@@ -426,20 +426,20 @@ SystemParametersInfo(SPI_SETDESKWALLPAPER, 0, "C:\\INC-WALLPAPER.bmp", SPIF_UPDA
 
 - 암호화 컨텍스트 획득
 
-![INC 랜섬웨어 분석 보고서 image 1](../assets/15/image-001.png)
+![INC 랜섬웨어 분석 보고서 image 1](../assets/inc/image-001.png)
 
 - 커맨드 라인 파싱
 
-![INC 랜섬웨어 분석 보고서 image 2](../assets/15/image-002.png)
-![INC 랜섬웨어 분석 보고서 image 3](../assets/15/image-003.png)
-![INC 랜섬웨어 분석 보고서 image 4](../assets/15/image-004.png)
-![INC 랜섬웨어 분석 보고서 image 5](../assets/15/image-005.png)
-![INC 랜섬웨어 분석 보고서 image 6](../assets/15/image-006.png)
-![INC 랜섬웨어 분석 보고서 image 7](../assets/15/image-007.png)
-![INC 랜섬웨어 분석 보고서 image 8](../assets/15/image-008.png)
-![INC 랜섬웨어 분석 보고서 image 9](../assets/15/image-009.png)
-![INC 랜섬웨어 분석 보고서 image 10](../assets/15/image-010.png)
-![INC 랜섬웨어 분석 보고서 image 11](../assets/15/image-011.png)
+![INC 랜섬웨어 분석 보고서 image 2](../assets/inc/image-002.png)
+![INC 랜섬웨어 분석 보고서 image 3](../assets/inc/image-003.png)
+![INC 랜섬웨어 분석 보고서 image 4](../assets/inc/image-004.png)
+![INC 랜섬웨어 분석 보고서 image 5](../assets/inc/image-005.png)
+![INC 랜섬웨어 분석 보고서 image 6](../assets/inc/image-006.png)
+![INC 랜섬웨어 분석 보고서 image 7](../assets/inc/image-007.png)
+![INC 랜섬웨어 분석 보고서 image 8](../assets/inc/image-008.png)
+![INC 랜섬웨어 분석 보고서 image 9](../assets/inc/image-009.png)
+![INC 랜섬웨어 분석 보고서 image 10](../assets/inc/image-010.png)
+![INC 랜섬웨어 분석 보고서 image 11](../assets/inc/image-011.png)
 
 ```
 커맨드라인 별 동작
@@ -458,156 +458,156 @@ SystemParametersInfo(SPI_SETDESKWALLPAPER, 0, "C:\\INC-WALLPAPER.bmp", SPIF_UPDA
 
 - 휴지통 비우기 (복구 방지)
 
-![INC 랜섬웨어 분석 보고서 image 12](../assets/15/image-012.png)
+![INC 랜섬웨어 분석 보고서 image 12](../assets/inc/image-012.png)
 
 - 프로세스 종료
 
-![INC 랜섬웨어 분석 보고서 image 13](../assets/15/image-013.png)
-![INC 랜섬웨어 분석 보고서 image 14](../assets/15/image-014.png)
+![INC 랜섬웨어 분석 보고서 image 13](../assets/inc/image-013.png)
+![INC 랜섬웨어 분석 보고서 image 14](../assets/inc/image-014.png)
 
 - 서비스 종료
 
-![INC 랜섬웨어 분석 보고서 image 15](../assets/15/image-015.png)
-![INC 랜섬웨어 분석 보고서 image 16](../assets/15/image-016.png)
-![INC 랜섬웨어 분석 보고서 image 17](../assets/15/image-017.png)
+![INC 랜섬웨어 분석 보고서 image 15](../assets/inc/image-015.png)
+![INC 랜섬웨어 분석 보고서 image 16](../assets/inc/image-016.png)
+![INC 랜섬웨어 분석 보고서 image 17](../assets/inc/image-017.png)
 
 - I/O Completion Port 생성
 
-![INC 랜섬웨어 분석 보고서 image 18](../assets/15/image-018.png)
-![INC 랜섬웨어 분석 보고서 image 19](../assets/15/image-019.png)
+![INC 랜섬웨어 분석 보고서 image 18](../assets/inc/image-018.png)
+![INC 랜섬웨어 분석 보고서 image 19](../assets/inc/image-019.png)
 
 - 워커 스레드
 
-![INC 랜섬웨어 분석 보고서 image 20](../assets/15/image-020.png)
-![INC 랜섬웨어 분석 보고서 image 21](../assets/15/image-021.png)
-![INC 랜섬웨어 분석 보고서 image 22](../assets/15/image-022.png)
+![INC 랜섬웨어 분석 보고서 image 20](../assets/inc/image-020.png)
+![INC 랜섬웨어 분석 보고서 image 21](../assets/inc/image-021.png)
+![INC 랜섬웨어 분석 보고서 image 22](../assets/inc/image-022.png)
 
 - AES-CBC 암호화
 
-![INC 랜섬웨어 분석 보고서 image 23](../assets/15/image-023.png)
+![INC 랜섬웨어 분석 보고서 image 23](../assets/inc/image-023.png)
 
 - AES 카운터 블록 암호화 (128비트, 14라운드)
 
-![INC 랜섬웨어 분석 보고서 image 24](../assets/15/image-024.png)
-![INC 랜섬웨어 분석 보고서 image 25](../assets/15/image-025.png)
-![INC 랜섬웨어 분석 보고서 image 26](../assets/15/image-026.png)
+![INC 랜섬웨어 분석 보고서 image 24](../assets/inc/image-024.png)
+![INC 랜섬웨어 분석 보고서 image 25](../assets/inc/image-025.png)
+![INC 랜섬웨어 분석 보고서 image 26](../assets/inc/image-026.png)
 
 - 콘솔 창 숨기기 (탐지 회피)
 
-![INC 랜섬웨어 분석 보고서 image 27](../assets/15/image-027.png)
+![INC 랜섬웨어 분석 보고서 image 27](../assets/inc/image-027.png)
 
 **파일 암호화**
 
-![INC 랜섬웨어 분석 보고서 image 28](../assets/15/image-028.png)
+![INC 랜섬웨어 분석 보고서 image 28](../assets/inc/image-028.png)
 
 - 파일 열기(읽기/쓰기 권한)
 
-![INC 랜섬웨어 분석 보고서 image 29](../assets/15/image-029.png)
+![INC 랜섬웨어 분석 보고서 image 29](../assets/inc/image-029.png)
 
 - 파일 사용 중인 프로세스 강제 종료 (Restart Manager API)
 
-![INC 랜섬웨어 분석 보고서 image 30](../assets/15/image-030.png)
-![INC 랜섬웨어 분석 보고서 image 31](../assets/15/image-031.png)
+![INC 랜섬웨어 분석 보고서 image 30](../assets/inc/image-030.png)
+![INC 랜섬웨어 분석 보고서 image 31](../assets/inc/image-031.png)
 
 - 파일 소유권 획득
 
-![INC 랜섬웨어 분석 보고서 image 32](../assets/15/image-032.png)
+![INC 랜섬웨어 분석 보고서 image 32](../assets/inc/image-032.png)
 
 - 공격자 RSA 공개키 하드코딩
 
-![INC 랜섬웨어 분석 보고서 image 33](../assets/15/image-033.png)
+![INC 랜섬웨어 분석 보고서 image 33](../assets/inc/image-033.png)
 
 - AES 키 생성 (32바이트)
 
-![INC 랜섬웨어 분석 보고서 image 34](../assets/15/image-034.png)
+![INC 랜섬웨어 분석 보고서 image 34](../assets/inc/image-034.png)
 
 - Curve25519 키 클램핑
 
-![INC 랜섬웨어 분석 보고서 image 35](../assets/15/image-035.png)
+![INC 랜섬웨어 분석 보고서 image 35](../assets/inc/image-035.png)
 
 - Curve25519 연산
 
-![INC 랜섬웨어 분석 보고서 image 36](../assets/15/image-036.png)
+![INC 랜섬웨어 분석 보고서 image 36](../assets/inc/image-036.png)
 
 - SHA-512 해시
 
-![INC 랜섬웨어 분석 보고서 image 37](../assets/15/image-037.png)
+![INC 랜섬웨어 분석 보고서 image 37](../assets/inc/image-037.png)
 
 - SHA-512 초기화
 
-![INC 랜섬웨어 분석 보고서 image 38](../assets/15/image-038.png)
+![INC 랜섬웨어 분석 보고서 image 38](../assets/inc/image-038.png)
 
 - SHA-512 업데이트
 
-![INC 랜섬웨어 분석 보고서 image 39](../assets/15/image-039.png)
+![INC 랜섬웨어 분석 보고서 image 39](../assets/inc/image-039.png)
 
 - 파일 확장자 추가 (.INC)
 
-![INC 랜섬웨어 분석 보고서 image 40](../assets/15/image-040.png)
+![INC 랜섬웨어 분석 보고서 image 40](../assets/inc/image-040.png)
 
 - AES 키 확장 (32바이트 -> 240바이트)
 
-![INC 랜섬웨어 분석 보고서 image 41](../assets/15/image-041.png)
-![INC 랜섬웨어 분석 보고서 image 42](../assets/15/image-042.png)
-![INC 랜섬웨어 분석 보고서 image 43](../assets/15/image-043.png)
+![INC 랜섬웨어 분석 보고서 image 41](../assets/inc/image-041.png)
+![INC 랜섬웨어 분석 보고서 image 42](../assets/inc/image-042.png)
+![INC 랜섬웨어 분석 보고서 image 43](../assets/inc/image-043.png)
 
 - 비동기 파일 읽기 (I/O Completion Port 사용) → 멀티 스레드
 
-![INC 랜섬웨어 분석 보고서 image 44](../assets/15/image-044.png)
+![INC 랜섬웨어 분석 보고서 image 44](../assets/inc/image-044.png)
 
 - 디렉터리 재귀 암호화
 
-![INC 랜섬웨어 분석 보고서 image 45](../assets/15/image-045.png)
+![INC 랜섬웨어 분석 보고서 image 45](../assets/inc/image-045.png)
 
 - 랜섬 노트 생성 (README.txt)
 
-![INC 랜섬웨어 분석 보고서 image 46](../assets/15/image-046.png)
-![INC 랜섬웨어 분석 보고서 image 47](../assets/15/image-047.png)
+![INC 랜섬웨어 분석 보고서 image 46](../assets/inc/image-046.png)
+![INC 랜섬웨어 분석 보고서 image 47](../assets/inc/image-047.png)
 
 - 디렉터리 모든 파일/폴더 열거
 
-![INC 랜섬웨어 분석 보고서 image 48](../assets/15/image-048.png)
-![INC 랜섬웨어 분석 보고서 image 49](../assets/15/image-049.png)
-![INC 랜섬웨어 분석 보고서 image 50](../assets/15/image-050.png)
+![INC 랜섬웨어 분석 보고서 image 48](../assets/inc/image-048.png)
+![INC 랜섬웨어 분석 보고서 image 49](../assets/inc/image-049.png)
+![INC 랜섬웨어 분석 보고서 image 50](../assets/inc/image-050.png)
 
 - 숨겨진 드라이브 로드
 
-![INC 랜섬웨어 분석 보고서 image 51](../assets/15/image-051.png)
-![INC 랜섬웨어 분석 보고서 image 52](../assets/15/image-052.png)
-![INC 랜섬웨어 분석 보고서 image 53](../assets/15/image-053.png)
-![INC 랜섬웨어 분석 보고서 image 54](../assets/15/image-054.png)
+![INC 랜섬웨어 분석 보고서 image 51](../assets/inc/image-051.png)
+![INC 랜섬웨어 분석 보고서 image 52](../assets/inc/image-052.png)
+![INC 랜섬웨어 분석 보고서 image 53](../assets/inc/image-053.png)
+![INC 랜섬웨어 분석 보고서 image 54](../assets/inc/image-054.png)
 
 - 5초 대기 (사용자 취소 가능성 차단)
 
-![INC 랜섬웨어 분석 보고서 image 55](../assets/15/image-055.png)
+![INC 랜섬웨어 분석 보고서 image 55](../assets/inc/image-055.png)
 
 - 모든 드라이브 암호화
 
-![INC 랜섬웨어 분석 보고서 image 56](../assets/15/image-056.png)
-![INC 랜섬웨어 분석 보고서 image 57](../assets/15/image-057.png)
+![INC 랜섬웨어 분석 보고서 image 56](../assets/inc/image-056.png)
+![INC 랜섬웨어 분석 보고서 image 57](../assets/inc/image-057.png)
 
 - 네트워크 공유 폴더 암호화
 
-![INC 랜섬웨어 분석 보고서 image 58](../assets/15/image-058.png)
-![INC 랜섬웨어 분석 보고서 image 59](../assets/15/image-059.png)
-![INC 랜섬웨어 분석 보고서 image 60](../assets/15/image-060.png)
+![INC 랜섬웨어 분석 보고서 image 58](../assets/inc/image-058.png)
+![INC 랜섬웨어 분석 보고서 image 59](../assets/inc/image-059.png)
+![INC 랜섬웨어 분석 보고서 image 60](../assets/inc/image-060.png)
 
 - 볼륨 섀도우 복사본(VSS) 삭제
 
-![INC 랜섬웨어 분석 보고서 image 61](../assets/15/image-061.png)
-![INC 랜섬웨어 분석 보고서 image 62](../assets/15/image-062.png)
+![INC 랜섬웨어 분석 보고서 image 61](../assets/inc/image-061.png)
+![INC 랜섬웨어 분석 보고서 image 62](../assets/inc/image-062.png)
 
 - 바탕화면 랜섬노트로 변경
 
-![INC 랜섬웨어 분석 보고서 image 63](../assets/15/image-063.png)
-![INC 랜섬웨어 분석 보고서 image 64](../assets/15/image-064.png)
-![INC 랜섬웨어 분석 보고서 image 65](../assets/15/image-065.png)
+![INC 랜섬웨어 분석 보고서 image 63](../assets/inc/image-063.png)
+![INC 랜섬웨어 분석 보고서 image 64](../assets/inc/image-064.png)
+![INC 랜섬웨어 분석 보고서 image 65](../assets/inc/image-065.png)
 
 - 연결된 프린터 랜섬노트 출력 (물리적)
 
-![INC 랜섬웨어 분석 보고서 image 66](../assets/15/image-066.png)
-![INC 랜섬웨어 분석 보고서 image 67](../assets/15/image-067.png)
-![INC 랜섬웨어 분석 보고서 image 68](../assets/15/image-068.png)
+![INC 랜섬웨어 분석 보고서 image 66](../assets/inc/image-066.png)
+![INC 랜섬웨어 분석 보고서 image 67](../assets/inc/image-067.png)
+![INC 랜섬웨어 분석 보고서 image 68](../assets/inc/image-068.png)
 
 ### **5. 복호화 기술 분석 (Decryption Strategy)**
 

@@ -215,107 +215,107 @@ Ciphertext[i] = Plaintext[i] ⊕ HC128_Keystream[i]
 
 - CSP(Cryptographic Service Provider) 컨텍스트 획득
 
-![Cloak 랜섬웨어 분석 보고서 image 1](../assets/14/image-001.png)
+![Cloak 랜섬웨어 분석 보고서 image 1](../assets/cloak/image-001.png)
 
 - Mutex 생성 (중복 실행 방지)
 
-![Cloak 랜섬웨어 분석 보고서 image 2](../assets/14/image-002.png)
+![Cloak 랜섬웨어 분석 보고서 image 2](../assets/cloak/image-002.png)
 
 - 각 드라이브 별 파일 암호화 수행 (시스템 내 논리 드라이브)
 
-![Cloak 랜섬웨어 분석 보고서 image 3](../assets/14/image-003.png)
+![Cloak 랜섬웨어 분석 보고서 image 3](../assets/cloak/image-003.png)
 
 - 드라이브 암호화 시작
 
-![Cloak 랜섬웨어 분석 보고서 image 4](../assets/14/image-004.png)
+![Cloak 랜섬웨어 분석 보고서 image 4](../assets/cloak/image-004.png)
 
 - 디렉터리 재귀 탐색
 
-![Cloak 랜섬웨어 분석 보고서 image 5](../assets/14/image-005.png)
-![Cloak 랜섬웨어 분석 보고서 image 6](../assets/14/image-006.png)
+![Cloak 랜섬웨어 분석 보고서 image 5](../assets/cloak/image-005.png)
+![Cloak 랜섬웨어 분석 보고서 image 6](../assets/cloak/image-006.png)
 
 - 파일/폴더 필터링 및 제외
 
-![Cloak 랜섬웨어 분석 보고서 image 7](../assets/14/image-007.png)
+![Cloak 랜섬웨어 분석 보고서 image 7](../assets/cloak/image-007.png)
 
 - 파일 큐 관리 함수
 
-![Cloak 랜섬웨어 분석 보고서 image 8](../assets/14/image-008.png)
+![Cloak 랜섬웨어 분석 보고서 image 8](../assets/cloak/image-008.png)
 
 - 암호화 스레드 생성 (CPU 코어 수)
 
-![Cloak 랜섬웨어 분석 보고서 image 9](../assets/14/image-009.png)
+![Cloak 랜섬웨어 분석 보고서 image 9](../assets/cloak/image-009.png)
 
 **암호화 워커 스레드**
 
-![Cloak 랜섬웨어 분석 보고서 image 10](../assets/14/image-010.png)
+![Cloak 랜섬웨어 분석 보고서 image 10](../assets/cloak/image-010.png)
 
 **암호화 함수**
 
 - 파일 속성 변경
 
-![Cloak 랜섬웨어 분석 보고서 image 11](../assets/14/image-011.png)
+![Cloak 랜섬웨어 분석 보고서 image 11](../assets/cloak/image-011.png)
 
 - 파일 확장자 변경
 
-![Cloak 랜섬웨어 분석 보고서 image 12](../assets/14/image-012.png)
+![Cloak 랜섬웨어 분석 보고서 image 12](../assets/cloak/image-012.png)
 
 - 파일 열기 (읽기/쓰기 권한)
 
-![Cloak 랜섬웨어 분석 보고서 image 13](../assets/14/image-013.png)
+![Cloak 랜섬웨어 분석 보고서 image 13](../assets/cloak/image-013.png)
 
 - 공개키 로드
 
-![Cloak 랜섬웨어 분석 보고서 image 14](../assets/14/image-014.png)
+![Cloak 랜섬웨어 분석 보고서 image 14](../assets/cloak/image-014.png)
 
 - 개인 키 생성 (32바이트)
 
-![Cloak 랜섬웨어 분석 보고서 image 15](../assets/14/image-015.png)
+![Cloak 랜섬웨어 분석 보고서 image 15](../assets/cloak/image-015.png)
 
 - Curve25519 스칼라 곱셈 (공개 키 생성)
 
-![Cloak 랜섬웨어 분석 보고서 image 16](../assets/14/image-016.png)
+![Cloak 랜섬웨어 분석 보고서 image 16](../assets/cloak/image-016.png)
 
 - Curve25519 ECDH (공유 비밀 생성)
 
-![Cloak 랜섬웨어 분석 보고서 image 17](../assets/14/image-017.png)
+![Cloak 랜섬웨어 분석 보고서 image 17](../assets/cloak/image-017.png)
 
 - SHA-512 KDF (64바이트 마스터 키 생성)
 
-![Cloak 랜섬웨어 분석 보고서 image 18](../assets/14/image-018.png)
+![Cloak 랜섬웨어 분석 보고서 image 18](../assets/cloak/image-018.png)
 
 - HC-128 State 초기화
 
-![Cloak 랜섬웨어 분석 보고서 image 19](../assets/14/image-019.png)
+![Cloak 랜섬웨어 분석 보고서 image 19](../assets/cloak/image-019.png)
 
 - 파일 크기 별 분기
 
-![Cloak 랜섬웨어 분석 보고서 image 20](../assets/14/image-020.png)
-![Cloak 랜섬웨어 분석 보고서 image 21](../assets/14/image-021.png)
+![Cloak 랜섬웨어 분석 보고서 image 20](../assets/cloak/image-020.png)
+![Cloak 랜섬웨어 분석 보고서 image 21](../assets/cloak/image-021.png)
 
 - 파일 암호화
 
-![Cloak 랜섬웨어 분석 보고서 image 22](../assets/14/image-022.png)
+![Cloak 랜섬웨어 분석 보고서 image 22](../assets/cloak/image-022.png)
 
 - 파일 끝 메타데이터 추가
 
-![Cloak 랜섬웨어 분석 보고서 image 23](../assets/14/image-023.png)
+![Cloak 랜섬웨어 분석 보고서 image 23](../assets/cloak/image-023.png)
 
 **Curve25519 스칼라 곱셈 함수**
 
-![Cloak 랜섬웨어 분석 보고서 image 24](../assets/14/image-024.png)
+![Cloak 랜섬웨어 분석 보고서 image 24](../assets/cloak/image-024.png)
 
 **SHA-512 해싱 함수**
 
-![Cloak 랜섬웨어 분석 보고서 image 25](../assets/14/image-025.png)
+![Cloak 랜섬웨어 분석 보고서 image 25](../assets/cloak/image-025.png)
 
 **HC-128 State 초기화 함수**
 
-![Cloak 랜섬웨어 분석 보고서 image 26](../assets/14/image-026.png)
+![Cloak 랜섬웨어 분석 보고서 image 26](../assets/cloak/image-026.png)
 
 **HC-128 키스트림 XOR 함수**
 
-![Cloak 랜섬웨어 분석 보고서 image 27](../assets/14/image-027.png)
+![Cloak 랜섬웨어 분석 보고서 image 27](../assets/cloak/image-027.png)
 
 ### **5. 복호화 기술 분석 (Decryption Strategy)**
 

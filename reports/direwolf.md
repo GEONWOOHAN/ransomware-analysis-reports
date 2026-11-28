@@ -337,53 +337,53 @@ os__ptr_File_WriteAt(
 
 - nanotime 초기화 (프로그램 시작 시간 기록)
 
-![Direwolf 랜섬웨어 분석 보고서 image 1](../assets/17/image-001.png)
+![Direwolf 랜섬웨어 분석 보고서 image 1](../assets/direwolf/image-001.png)
 
 - 런타임 초기화
 
-![Direwolf 랜섬웨어 분석 보고서 image 2](../assets/17/image-002.png)
+![Direwolf 랜섬웨어 분석 보고서 image 2](../assets/direwolf/image-002.png)
 
 - 가비지 컬렉터 활성화
 
-![Direwolf 랜섬웨어 분석 보고서 image 3](../assets/17/image-003.png)
+![Direwolf 랜섬웨어 분석 보고서 image 3](../assets/direwolf/image-003.png)
 
 - main.main 함수 호출 (랜섬웨어 실행 시작점)
 
-![Direwolf 랜섬웨어 분석 보고서 image 4](../assets/17/image-004.png)
+![Direwolf 랜섬웨어 분석 보고서 image 4](../assets/direwolf/image-004.png)
 
 - 프로그램 종료 전 정리 작업
 
-![Direwolf 랜섬웨어 분석 보고서 image 5](../assets/17/image-005.png)
+![Direwolf 랜섬웨어 분석 보고서 image 5](../assets/direwolf/image-005.png)
 
 - 프로세스 종료
 
-![Direwolf 랜섬웨어 분석 보고서 image 6](../assets/17/image-006.png)
+![Direwolf 랜섬웨어 분석 보고서 image 6](../assets/direwolf/image-006.png)
 
 **main.main 함수**
 
 - 명령줄 인자 파싱 (-p 옵션 : 프로세스 경로)
 
-![Direwolf 랜섬웨어 분석 보고서 image 7](../assets/17/image-007.png)
+![Direwolf 랜섬웨어 분석 보고서 image 7](../assets/direwolf/image-007.png)
 
 - 중복 실행 체크
 
-![Direwolf 랜섬웨어 분석 보고서 image 8](../assets/17/image-008.png)
+![Direwolf 랜섬웨어 분석 보고서 image 8](../assets/direwolf/image-008.png)
 
 - 완료 마커 파일 존재 여부 확인 (C:\BGDKecuqlc2d9akd.exe)
 
-![Direwolf 랜섬웨어 분석 보고서 image 9](../assets/17/image-009.png)
-![Direwolf 랜섬웨어 분석 보고서 image 10](../assets/17/image-010.png)
+![Direwolf 랜섬웨어 분석 보고서 image 9](../assets/direwolf/image-009.png)
+![Direwolf 랜섬웨어 분석 보고서 image 10](../assets/direwolf/image-010.png)
 
 - 뮤텍스 열기 시도 (Global\BGDKecuqlc2d9akd)
 
-![Direwolf 랜섬웨어 분석 보고서 image 11](../assets/17/image-011.png)
-![Direwolf 랜섬웨어 분석 보고서 image 12](../assets/17/image-012.png)
+![Direwolf 랜섬웨어 분석 보고서 image 11](../assets/direwolf/image-011.png)
+![Direwolf 랜섬웨어 분석 보고서 image 12](../assets/direwolf/image-012.png)
 
 - 고루틴 시작
 
-![Direwolf 랜섬웨어 분석 보고서 image 13](../assets/17/image-013.png)
-![Direwolf 랜섬웨어 분석 보고서 image 14](../assets/17/image-014.png)
-![Direwolf 랜섬웨어 분석 보고서 image 15](../assets/17/image-015.png)
+![Direwolf 랜섬웨어 분석 보고서 image 13](../assets/direwolf/image-013.png)
+![Direwolf 랜섬웨어 분석 보고서 image 14](../assets/direwolf/image-014.png)
+![Direwolf 랜섬웨어 분석 보고서 image 15](../assets/direwolf/image-015.png)
 
 ```
 Close_Service : 백업/보안 서비스 종료
@@ -396,145 +396,145 @@ main.main.func2 : 암호화 진행 상황 모니터링 - 주기적 로깅
 
 - 2초 대기 (서비스 종료 시간 확보)
 
-![Direwolf 랜섬웨어 분석 보고서 image 16](../assets/17/image-016.png)
+![Direwolf 랜섬웨어 분석 보고서 image 16](../assets/direwolf/image-016.png)
 
 - WaitGroup 생성 (병렬 암호화 동기화용)
 
-![Direwolf 랜섬웨어 분석 보고서 image 17](../assets/17/image-017.png)
+![Direwolf 랜섬웨어 분석 보고서 image 17](../assets/direwolf/image-017.png)
 
 - 시스템 강제 재부팅 (10초 후)
 
-![Direwolf 랜섬웨어 분석 보고서 image 18](../assets/17/image-018.png)
+![Direwolf 랜섬웨어 분석 보고서 image 18](../assets/direwolf/image-018.png)
 
 - 랜섬웨어 실행 파일 삭제 (3초 후)
 
-![Direwolf 랜섬웨어 분석 보고서 image 19](../assets/17/image-019.png)
+![Direwolf 랜섬웨어 분석 보고서 image 19](../assets/direwolf/image-019.png)
 
 - 뮤텍스 해제
 
-![Direwolf 랜섬웨어 분석 보고서 image 20](../assets/17/image-020.png)
+![Direwolf 랜섬웨어 분석 보고서 image 20](../assets/direwolf/image-020.png)
 
 **Close\_Service 함수 (백업/보안 서비스 종료)**
 
-![Direwolf 랜섬웨어 분석 보고서 image 21](../assets/17/image-021.png)
-![Direwolf 랜섬웨어 분석 보고서 image 22](../assets/17/image-022.png)
-![Direwolf 랜섬웨어 분석 보고서 image 23](../assets/17/image-023.png)
-![Direwolf 랜섬웨어 분석 보고서 image 24](../assets/17/image-024.png)
+![Direwolf 랜섬웨어 분석 보고서 image 21](../assets/direwolf/image-021.png)
+![Direwolf 랜섬웨어 분석 보고서 image 22](../assets/direwolf/image-022.png)
+![Direwolf 랜섬웨어 분석 보고서 image 23](../assets/direwolf/image-023.png)
+![Direwolf 랜섬웨어 분석 보고서 image 24](../assets/direwolf/image-024.png)
 
 **Close\_Log 함수 (로그 서비스 종료)**
 
-![Direwolf 랜섬웨어 분석 보고서 image 25](../assets/17/image-025.png)
-![Direwolf 랜섬웨어 분석 보고서 image 26](../assets/17/image-026.png)
+![Direwolf 랜섬웨어 분석 보고서 image 25](../assets/direwolf/image-025.png)
+![Direwolf 랜섬웨어 분석 보고서 image 26](../assets/direwolf/image-026.png)
 
 **Clear\_Recover 함수 (섀도우 카피/백업 삭제)**
 
-![Direwolf 랜섬웨어 분석 보고서 image 27](../assets/17/image-027.png)
-![Direwolf 랜섬웨어 분석 보고서 image 28](../assets/17/image-028.png)
+![Direwolf 랜섬웨어 분석 보고서 image 27](../assets/direwolf/image-027.png)
+![Direwolf 랜섬웨어 분석 보고서 image 28](../assets/direwolf/image-028.png)
 
 **Close\_Process 함수 (DB/백업 프로세스 종료)**
 
-![Direwolf 랜섬웨어 분석 보고서 image 29](../assets/17/image-029.png)
-![Direwolf 랜섬웨어 분석 보고서 image 30](../assets/17/image-030.png)
+![Direwolf 랜섬웨어 분석 보고서 image 29](../assets/direwolf/image-029.png)
+![Direwolf 랜섬웨어 분석 보고서 image 30](../assets/direwolf/image-030.png)
 
 **main.main.func1 함수 (Traverse\_Disk 함수 호출)**
 
-![Direwolf 랜섬웨어 분석 보고서 image 31](../assets/17/image-031.png)
+![Direwolf 랜섬웨어 분석 보고서 image 31](../assets/direwolf/image-031.png)
 
 **TraverseDisk 함수 (디스크 순회 및 암호화)**
 
-![Direwolf 랜섬웨어 분석 보고서 image 32](../assets/17/image-032.png)
-![Direwolf 랜섬웨어 분석 보고서 image 33](../assets/17/image-033.png)
-![Direwolf 랜섬웨어 분석 보고서 image 34](../assets/17/image-034.png)
-![Direwolf 랜섬웨어 분석 보고서 image 35](../assets/17/image-035.png)
-![Direwolf 랜섬웨어 분석 보고서 image 36](../assets/17/image-036.png)
-![Direwolf 랜섬웨어 분석 보고서 image 37](../assets/17/image-037.png)
-![Direwolf 랜섬웨어 분석 보고서 image 38](../assets/17/image-038.png)
+![Direwolf 랜섬웨어 분석 보고서 image 32](../assets/direwolf/image-032.png)
+![Direwolf 랜섬웨어 분석 보고서 image 33](../assets/direwolf/image-033.png)
+![Direwolf 랜섬웨어 분석 보고서 image 34](../assets/direwolf/image-034.png)
+![Direwolf 랜섬웨어 분석 보고서 image 35](../assets/direwolf/image-035.png)
+![Direwolf 랜섬웨어 분석 보고서 image 36](../assets/direwolf/image-036.png)
+![Direwolf 랜섬웨어 분석 보고서 image 37](../assets/direwolf/image-037.png)
+![Direwolf 랜섬웨어 분석 보고서 image 38](../assets/direwolf/image-038.png)
 
 **main.Traverse\_Files.func1 함수 (파일/디렉터리 방문)**
 
-![Direwolf 랜섬웨어 분석 보고서 image 39](../assets/17/image-039.png)
-![Direwolf 랜섬웨어 분석 보고서 image 40](../assets/17/image-040.png)
-![Direwolf 랜섬웨어 분석 보고서 image 41](../assets/17/image-041.png)
-![Direwolf 랜섬웨어 분석 보고서 image 42](../assets/17/image-042.png)
-![Direwolf 랜섬웨어 분석 보고서 image 43](../assets/17/image-043.png)
-![Direwolf 랜섬웨어 분석 보고서 image 44](../assets/17/image-044.png)
+![Direwolf 랜섬웨어 분석 보고서 image 39](../assets/direwolf/image-039.png)
+![Direwolf 랜섬웨어 분석 보고서 image 40](../assets/direwolf/image-040.png)
+![Direwolf 랜섬웨어 분석 보고서 image 41](../assets/direwolf/image-041.png)
+![Direwolf 랜섬웨어 분석 보고서 image 42](../assets/direwolf/image-042.png)
+![Direwolf 랜섬웨어 분석 보고서 image 43](../assets/direwolf/image-043.png)
+![Direwolf 랜섬웨어 분석 보고서 image 44](../assets/direwolf/image-044.png)
 
 - 암호화 제외
 
-![Direwolf 랜섬웨어 분석 보고서 image 45](../assets/17/image-045.png)
+![Direwolf 랜섬웨어 분석 보고서 image 45](../assets/direwolf/image-045.png)
 
 - 랜섬노트 내용
 
-![Direwolf 랜섬웨어 분석 보고서 image 46](../assets/17/image-046.png)
+![Direwolf 랜섬웨어 분석 보고서 image 46](../assets/direwolf/image-046.png)
 
 **Check\_Pass 함수 (암호화 제외 확장자 필터링)**
 
-![Direwolf 랜섬웨어 분석 보고서 image 47](../assets/17/image-047.png)
-![Direwolf 랜섬웨어 분석 보고서 image 48](../assets/17/image-048.png)
+![Direwolf 랜섬웨어 분석 보고서 image 47](../assets/direwolf/image-047.png)
+![Direwolf 랜섬웨어 분석 보고서 image 48](../assets/direwolf/image-048.png)
 
 **main.main.func2 함수 (암호화 진행 상황 모니터링 - 주기적 로깅)**
 
-![Direwolf 랜섬웨어 분석 보고서 image 49](../assets/17/image-049.png)
-![Direwolf 랜섬웨어 분석 보고서 image 50](../assets/17/image-050.png)
+![Direwolf 랜섬웨어 분석 보고서 image 49](../assets/direwolf/image-049.png)
+![Direwolf 랜섬웨어 분석 보고서 image 50](../assets/direwolf/image-050.png)
 
 **main.main.func3 함수 (암호화 함수 호출)**
 
-![Direwolf 랜섬웨어 분석 보고서 image 51](../assets/17/image-051.png)
+![Direwolf 랜섬웨어 분석 보고서 image 51](../assets/direwolf/image-051.png)
 
 **encryptFile (파일 암호화)**
 
 - 푸터 시그니처 생성
 
-![Direwolf 랜섬웨어 분석 보고서 image 52](../assets/17/image-052.png)
+![Direwolf 랜섬웨어 분석 보고서 image 52](../assets/direwolf/image-052.png)
 
 - RtlGenRandom 호출 (32바이트 임시 개인키 생성)
 
-![Direwolf 랜섬웨어 분석 보고서 image 53](../assets/17/image-053.png)
+![Direwolf 랜섬웨어 분석 보고서 image 53](../assets/direwolf/image-053.png)
 
 - Curve25519 연산 (G \* 임시 개인키) -> 32바이트 임시 공개키 생성
 
-![Direwolf 랜섬웨어 분석 보고서 image 54](../assets/17/image-054.png)
+![Direwolf 랜섬웨어 분석 보고서 image 54](../assets/direwolf/image-054.png)
 
 - Curve25519 연산 (임시 개인키, 공격자 공개키) -> ECDH 공유 비밀 생성
 
-![Direwolf 랜섬웨어 분석 보고서 image 55](../assets/17/image-055.png)
+![Direwolf 랜섬웨어 분석 보고서 image 55](../assets/direwolf/image-055.png)
 
 - 공격자 Curve25519 공개키 (32바이트)
 
-![Direwolf 랜섬웨어 분석 보고서 image 56](../assets/17/image-056.png)
+![Direwolf 랜섬웨어 분석 보고서 image 56](../assets/direwolf/image-056.png)
 
 - .direwolf 확장자 추가
 
-![Direwolf 랜섬웨어 분석 보고서 image 57](../assets/17/image-057.png)
+![Direwolf 랜섬웨어 분석 보고서 image 57](../assets/direwolf/image-057.png)
 
 - 파일 열기 (쓰기 권한)
 
-![Direwolf 랜섬웨어 분석 보고서 image 58](../assets/17/image-058.png)
+![Direwolf 랜섬웨어 분석 보고서 image 58](../assets/direwolf/image-058.png)
 
 - SHA-256 Hash (ECDH 공유 비밀) -> ChaCha20 암호화 키 (32바이트)
 
-![Direwolf 랜섬웨어 분석 보고서 image 59](../assets/17/image-059.png)
+![Direwolf 랜섬웨어 분석 보고서 image 59](../assets/direwolf/image-059.png)
 
 - SHA-256 Hash (ChaCha20 암호화 키) -> ChaCha20 Nonce 추출용 (32바이트)
 
-![Direwolf 랜섬웨어 분석 보고서 image 60](../assets/17/image-060.png)
+![Direwolf 랜섬웨어 분석 보고서 image 60](../assets/direwolf/image-060.png)
 
 - ChaCha20 스트림 암호 초기화 (32바이트 키, 12바이트 Nonce)
 
-![Direwolf 랜섬웨어 분석 보고서 image 61](../assets/17/image-061.png)
+![Direwolf 랜섬웨어 분석 보고서 image 61](../assets/direwolf/image-061.png)
 
 - 파일 크기 검사 (1MB 초과 시, 첫 1MB만 암호화) -> 부분 암호화
 
-![Direwolf 랜섬웨어 분석 보고서 image 62](../assets/17/image-062.png)
+![Direwolf 랜섬웨어 분석 보고서 image 62](../assets/direwolf/image-062.png)
 
 - ChaCha20 KeyStream XOR 연산 (파일 데이터 암호화)
 
-![Direwolf 랜섬웨어 분석 보고서 image 63](../assets/17/image-063.png)
+![Direwolf 랜섬웨어 분석 보고서 image 63](../assets/direwolf/image-063.png)
 
 - 푸터 쓰기 (임시 공개키 32바이트 + 시그니처 6바이트)
 
-![Direwolf 랜섬웨어 분석 보고서 image 64](../assets/17/image-064.png)
-![Direwolf 랜섬웨어 분석 보고서 image 65](../assets/17/image-065.png)
+![Direwolf 랜섬웨어 분석 보고서 image 64](../assets/direwolf/image-064.png)
+![Direwolf 랜섬웨어 분석 보고서 image 65](../assets/direwolf/image-065.png)
 
 ### **5. 복호화 기술 분석 (Decryption Strategy)**
 

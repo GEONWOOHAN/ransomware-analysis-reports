@@ -24,63 +24,63 @@
 
 - ida에서 Beast 랜섬웨어가 AV의 문자열 패턴 매칭으로 악성코드 탐지를 회피하기 위해 rdata가 0x55 XOR 연산으로 난독화 돼 있음을 확인
 
-![[그림 1] 난독화된 문자열 (sub_4082A5)](../assets/03/image-001.png)
+![[그림 1] 난독화된 문자열 (sub_4082A5)](../assets/beast/image-001.png)
 
 #### **4.1 암호화 실행 환경 CSP(Crypto Service Provider) 확인 함수**
 
 - Windows XP ~ 11 여러 환경에서 CSP가 존재하는지 확인하여 원활한 암호화 작업을 수행하기 위한 함수가 존재함
 - 만약 CSP가 존재하지 않아 CryptGenRandom을 사용할 수 없다면 하드 코딩된 MT19937 난수 생성기를 이용해 난수 생성
 
-![[그림 2] CSP확인하여 암호화 핸들 설정 함수(sub_4082A5)](../assets/03/image-002.png)
-![[그림 3] MIT19937 난수 생성기 초기 셋팅 설정 (sub_408423)](../assets/03/image-003.png)
-![[그림 4] MIT19937 난수 생성 코드(sub_408519)](../assets/03/image-004.png)
+![[그림 2] CSP확인하여 암호화 핸들 설정 함수(sub_4082A5)](../assets/beast/image-002.png)
+![[그림 3] MIT19937 난수 생성기 초기 셋팅 설정 (sub_408423)](../assets/beast/image-003.png)
+![[그림 4] MIT19937 난수 생성 코드(sub_408519)](../assets/beast/image-004.png)
 
 #### **4.2 default.key 파일 생성(공개키 파일)**
 
 - CryptGenRandom으로 생성한 32byte 난수값과 default.key 공개키 파일 32byte를 사용해 Curve25519 계산하기 위해 default.key 파일 생성
 - default.key 파일 내용 생성 과정은 CryptoGenRandom(32) → ECDH로 key 가공 SHA-512로 64byte 해싱 → ChaCha20 암호화 수행하여 default.key 파일에 쓰기
 
-![[그림 5] v14에 난독화된 default.key 문자열 사용 확인 (sub_40283B)](../assets/03/image-005.png)
-![[그림 6] default.key 파일 내용 생성과정(sub_40283B)](../assets/03/image-006.png)
+![[그림 5] v14에 난독화된 default.key 문자열 사용 확인 (sub_40283B)](../assets/beast/image-005.png)
+![[그림 6] default.key 파일 내용 생성과정(sub_40283B)](../assets/beast/image-006.png)
 
 - 만약 CryptoGenRandom을 통해 32byte 키가 만들어지지 않았다면 원할한 암호화를 위해 MT19937 난수 생성기를 사용해서 32byte 난수값 생성
 
-![[그림 7] CryptoGenRandom을 이용해 32byte 난수값 생성(sub_4048D1)](../assets/03/image-007.png)
-![[그림 8] Curve25519로 난수값 가공 (sub_4055D8)](../assets/03/image-008.png)
-![[그림 9] SHA512 을 이용해 32byte 난수값 64byte 해싱 (sub_40688B)](../assets/03/image-009.png)
-![[그림 10] byte_4018A0 SHA-512 IV 메모리 값 (sub_40688B)](../assets/03/image-010.png)
+![[그림 7] CryptoGenRandom을 이용해 32byte 난수값 생성(sub_4048D1)](../assets/beast/image-007.png)
+![[그림 8] Curve25519로 난수값 가공 (sub_4055D8)](../assets/beast/image-008.png)
+![[그림 9] SHA512 을 이용해 32byte 난수값 64byte 해싱 (sub_40688B)](../assets/beast/image-009.png)
+![[그림 10] byte_4018A0 SHA-512 IV 메모리 값 (sub_40688B)](../assets/beast/image-010.png)
 
 - ChaCha20 state 구성 방식 확인 가능 (sub\_4027EC → sub\_4026F8)
 
-![Beast 랜섬웨어 암호 및 복호화 기술 분석 보고서 image 11](../assets/03/image-011.png)
-![[그림 12] 실제 생성된 default.key 생성 파일](../assets/03/image-012.png)
+![Beast 랜섬웨어 암호 및 복호화 기술 분석 보고서 image 11](../assets/beast/image-011.png)
+![[그림 12] 실제 생성된 default.key 생성 파일](../assets/beast/image-012.png)
 
 #### **4.3 실제 파일 암호화 수행**
 
 - 암호화할 파일 별로 ChaCha키를 생성한 뒤 파일의 크기에 따라 파일 데이터 암호화를 수행한다.
 
-![[그림 13] 현재 시스템 코어 개수 * 6개 만큼의 암호화 스레드 생성(sub_40901E)](../assets/03/image-013.png)
+![[그림 13] 현재 시스템 코어 개수 * 6개 만큼의 암호화 스레드 생성(sub_40901E)](../assets/beast/image-013.png)
 
 - byte\_412E98에 저장된 default.key의 공격자 공개키 32바이트를 CryptGenRandom으로 생성한 32바이트 난수값(v128)과 Curve25519 ECDH 계산하고, 그 결과(v127)와 v128로 생성한 임시 공개키(v119)를 연결하여 SHA-512 해싱한 64바이트 값의 첫 32바이트는 ChaCha20 키로, 그 다음 12바이트는 Nonce로 사용하여 키스트림을 생성하고 카운터는 0부터 시작됨
 
-![[그림 14] 암호화에 사용하는 실제 키 생성 로직(sub_402C17)](../assets/03/image-014.png)
-![[그림 15] default.key에서 Load되는 32byte 값](../assets/03/image-015.png)
-![[그림 16] 파일 크기별 분기점(sub_402C17)](../assets/03/image-016.png)
+![[그림 14] 암호화에 사용하는 실제 키 생성 로직(sub_402C17)](../assets/beast/image-014.png)
+![[그림 15] default.key에서 Load되는 32byte 값](../assets/beast/image-015.png)
+![[그림 16] 파일 크기별 분기점(sub_402C17)](../assets/beast/image-016.png)
 
 - sub\_40273E에서 생성된 KeyStream과 XOR로 암호화(a1=ChaCha20 상태, a2=데이터 포인터, a3=길이)
 
-![[그림 17] 대용량(1GB 이상) 파일 암호화 로직(sub_402C17)](../assets/03/image-017.png)
+![[그림 17] 대용량(1GB 이상) 파일 암호화 로직(sub_402C17)](../assets/beast/image-017.png)
 
 - sub\_40273E에서 생성된 KeyStream과 XOR로 암호화 (a1=ChaCha20 상태, a2=데이터 포인터, a3=길이)
 
-![[그림 17] 소용량(1GB 이하) 파일 암호화 로직(sub_402C17)](../assets/03/image-018.png)
-![[그림 18] ChaCha20 XOR 암호화 함수(sub_40273E)](../assets/03/image-019.png)
+![[그림 17] 소용량(1GB 이하) 파일 암호화 로직(sub_402C17)](../assets/beast/image-018.png)
+![[그림 18] ChaCha20 XOR 암호화 함수(sub_40273E)](../assets/beast/image-019.png)
 
 #### **4.4 Key 생성 및 스트림 동적 분석**
 
 - xdbg64를 이용해 암호화된 파일(dog.png)을 사용해서 검증
 
-![[그림 19] 검증에 사용할 default.key 파일](../assets/03/image-020.png)
+![[그림 19] 검증에 사용할 default.key 파일](../assets/beast/image-020.png)
 
 > 21 7B 62 43 CF E8 03 E5 70 A4 DC 43 28 EC 4C 3B   
 > 41 88 AE E6 DC 38 57 1A 50 E1 97 DF B0 31 9C 39
@@ -136,11 +136,11 @@ powershell -command "[BitConverter]::ToString((New-Object Security.Cryptography.
 
 268284D81AE0AE876DBD2C37BD40C9940E01CF68F9A022A9EF8C52091AFC62B344D2BEDE64FF2AE3DB0AB872F735A1CAE924D62A0A32580BE9414CEF545020EC
 
-![[그림 20] 검증 성공 xdbg 메모리 덤프](../assets/03/image-021.png)
+![[그림 20] 검증 성공 xdbg 메모리 덤프](../assets/beast/image-021.png)
 
 #### **4.5 암호화 흐름도**
 
-![[그림 21] 암호화 흐름도](../assets/03/image-022.png)
+![[그림 21] 암호화 흐름도](../assets/beast/image-022.png)
 
 ### **5. 복호화 기술 분석**
 
@@ -226,7 +226,7 @@ ciphertext = encrypted_data[:-METADATA_SIZE]
 
 ### **6. 요약 및 결론**
 
-![[그림 22] 암호화 워크플로우 요약](../assets/03/image-023.png)
+![[그림 22] 암호화 워크플로우 요약](../assets/beast/image-023.png)
 
 - 분석된 전체 암호화 과정은 위 도식과 같이 난수값 생성(CryptGenRandom)부터 Encrypted File(암호화)까지 순차적으로 진행되며, 각 단계별 상세 동작은 다음과 같다.
   - Step 1. 키 교환 준비로 각 파일별로 독립된 대칭키를 만들기 위해 CryptGenRandom(32byte)를 사용해 임시 개인키 후보를 생성하고 default.key 파일에서 공격자의 고정 공개키 32byte를 로드하여 임시 개인키와 X22519 ECDH 연산을 수행해 32byte 공유 비밀을 생성한다.
@@ -253,41 +253,41 @@ ciphertext = encrypted_data[:-METADATA_SIZE]
 
 중단점 후보
 
-![Beast 랜섬웨어 암호 및 복호화 기술 분석 보고서 image 24](../assets/03/image-024.png)
+![Beast 랜섬웨어 암호 및 복호화 기술 분석 보고서 image 24](../assets/beast/image-024.png)
 
 412E98이 마스터키
 
-![Beast 랜섬웨어 암호 및 복호화 기술 분석 보고서 image 25](../assets/03/image-025.png)
+![Beast 랜섬웨어 암호 및 복호화 기술 분석 보고서 image 25](../assets/beast/image-025.png)
 
 CryptGenRandom 쓰는 함수 사용 확인
 
-![Beast 랜섬웨어 암호 및 복호화 기술 분석 보고서 image 26](../assets/03/image-026.png)
+![Beast 랜섬웨어 암호 및 복호화 기술 분석 보고서 image 26](../assets/beast/image-026.png)
 
 SHA-512 기반 키 파생 함수 호출 확인
 
-![Beast 랜섬웨어 암호 및 복호화 기술 분석 보고서 image 27](../assets/03/image-027.png)
+![Beast 랜섬웨어 암호 및 복호화 기술 분석 보고서 image 27](../assets/beast/image-027.png)
 
 여기서 ecx의 값을 확인하여 암호화 하는 함수(sub\_40273E) 호출되는 확인
 
-![Beast 랜섬웨어 암호 및 복호화 기술 분석 보고서 image 28](../assets/03/image-028.png)
+![Beast 랜섬웨어 암호 및 복호화 기술 분석 보고서 image 28](../assets/beast/image-028.png)
 
 1GB 이하 파일 암호화 시 sub\_40273E (키스트림 XOR) 호출하는 부분
 
-![Beast 랜섬웨어 암호 및 복호화 기술 분석 보고서 image 29](../assets/03/image-029.png)
-![Beast 랜섬웨어 암호 및 복호화 기술 분석 보고서 image 30](../assets/03/image-030.png)
+![Beast 랜섬웨어 암호 및 복호화 기술 분석 보고서 image 29](../assets/beast/image-029.png)
+![Beast 랜섬웨어 암호 및 복호화 기술 분석 보고서 image 30](../assets/beast/image-030.png)
 
 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 21 7B 62 43 CF E8 03 E5 70 A4 DC 43 28 EC 4C 3B 41 88 AE E6 DC 38 57 1A 50 E1 97 DF B0 31 9C 39 62 08 1B 55 E4 97 DD EE 61 4B 9A E7 BD 79 18 CC 6E 27 03 2B 9B 8F DB 44 18 AD 2F 07 B9 69 24 DC A9 31 8C 0B 45 C6 A7 28 2B 8F 69 A2 1D 6A A2 87 04 6E 4D 55 65 E0 49 7A 47 6F E7 F1 74 48 4E 3A 
 
-![Beast 랜섬웨어 암호 및 복호화 기술 분석 보고서 image 31](../assets/03/image-031.png)
+![Beast 랜섬웨어 암호 및 복호화 기술 분석 보고서 image 31](../assets/beast/image-031.png)
 
 edi에 default.key 파일의 0x00을 제외한 앞의 32byte 값 Load하는 것을 확인
 
-![Beast 랜섬웨어 암호 및 복호화 기술 분석 보고서 image 32](../assets/03/image-032.png)
+![Beast 랜섬웨어 암호 및 복호화 기술 분석 보고서 image 32](../assets/beast/image-032.png)
 
 두번째 4055D8로 생성된 결괏값을 SHA512 해싱하여 64byte 값이 생기는 것 확인
 
-![Beast 랜섬웨어 암호 및 복호화 기술 분석 보고서 image 33](../assets/03/image-033.png)
-![Beast 랜섬웨어 암호 및 복호화 기술 분석 보고서 image 34](../assets/03/image-034.png)
+![Beast 랜섬웨어 암호 및 복호화 기술 분석 보고서 image 33](../assets/beast/image-033.png)
+![Beast 랜섬웨어 암호 및 복호화 기술 분석 보고서 image 34](../assets/beast/image-034.png)
 
 아래의 .ps1 스크립트로 검증
 
@@ -298,7 +298,7 @@ powershell -command "[BitConverter]::ToString((New-Object Security.Cryptography.
 
 중단점 재 설정
 
-![Beast 랜섬웨어 암호 및 복호화 기술 분석 보고서 image 35](../assets/03/image-035.png)
+![Beast 랜섬웨어 암호 및 복호화 기술 분석 보고서 image 35](../assets/beast/image-035.png)
 
 CryptGenRandom 값이랑 default.key 32바이트를 다음 스크립트로 커브 돌렸을 때 결괏값이 맞는지 확인하기
 
@@ -322,7 +322,7 @@ print(shared.hex())
 
 위 스크립트 결과값: 1e14bc33ff07526ebc5a7d64e34862e82bc910003fdf1a109f549d5f208f923f
 
-![Beast 랜섬웨어 암호 및 복호화 기술 분석 보고서 image 36](../assets/03/image-036.png)
+![Beast 랜섬웨어 암호 및 복호화 기술 분석 보고서 image 36](../assets/beast/image-036.png)
 
 검증 확인 완료
 
@@ -375,7 +375,7 @@ dog.jpg
 4. 키: CE52F2F2D57F2875699E2A0BB73805BFAE44CD9B84AA0D4F65D95DD4802E31EF IV: EC7C3AFB76622F43E6D1B065
 5. 키스트림 예상: 268284D81AE0AE876DBD2C37BD40C9940E01CF68F9A022A9EF8C52091AFC62B344D2BEDE64FF2AE3DB0AB872F735A1CAE924D62A0A32580BE9414CEF545020EC
 
-![Beast 랜섬웨어 암호 및 복호화 기술 분석 보고서 image 37](../assets/03/image-037.png)
+![Beast 랜섬웨어 암호 및 복호화 기술 분석 보고서 image 37](../assets/beast/image-037.png)
 
 #### **7.2 최종 복호화 코드**
 

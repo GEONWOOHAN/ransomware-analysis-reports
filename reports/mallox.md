@@ -223,62 +223,62 @@ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx // 16 bytes Const2:
 
 - 러시아/CIS 국가 언어 검사 (실행 제외)
 
-![Mallox 랜섬웨어 분석 보고서 image 1](../assets/16/image-001.png)
+![Mallox 랜섬웨어 분석 보고서 image 1](../assets/mallox/image-001.png)
 
 - 뮤텍스 생성 (중복 실행 방지)
 
-![Mallox 랜섬웨어 분석 보고서 image 2](../assets/16/image-002.png)
+![Mallox 랜섬웨어 분석 보고서 image 2](../assets/mallox/image-002.png)
 
 - 고성능 전원 모드 설정 (암호화 속도 최적화)
 
-![Mallox 랜섬웨어 분석 보고서 image 3](../assets/16/image-003.png)
+![Mallox 랜섬웨어 분석 보고서 image 3](../assets/mallox/image-003.png)
 
 - 권한 상승
 
-![Mallox 랜섬웨어 분석 보고서 image 4](../assets/16/image-004.png)
-![Mallox 랜섬웨어 분석 보고서 image 5](../assets/16/image-005.png)
+![Mallox 랜섬웨어 분석 보고서 image 4](../assets/mallox/image-004.png)
+![Mallox 랜섬웨어 분석 보고서 image 5](../assets/mallox/image-005.png)
 
 - 첫 번째 작업 스레드 생성 (복구 방지/섀도우 카피 삭제)
 
-![Mallox 랜섬웨어 분석 보고서 image 6](../assets/16/image-006.png)
-![Mallox 랜섬웨어 분석 보고서 image 7](../assets/16/image-007.png)
-![Mallox 랜섬웨어 분석 보고서 image 8](../assets/16/image-008.png)
+![Mallox 랜섬웨어 분석 보고서 image 6](../assets/mallox/image-006.png)
+![Mallox 랜섬웨어 분석 보고서 image 7](../assets/mallox/image-007.png)
+![Mallox 랜섬웨어 분석 보고서 image 8](../assets/mallox/image-008.png)
 
 - 랜섬노트 내용
 
-![Mallox 랜섬웨어 분석 보고서 image 9](../assets/16/image-009.png)
+![Mallox 랜섬웨어 분석 보고서 image 9](../assets/mallox/image-009.png)
 
 - 두 번째 작업 스레드 생성 (방어 도구 제거)
 
-![Mallox 랜섬웨어 분석 보고서 image 10](../assets/16/image-010.png)
-![Mallox 랜섬웨어 분석 보고서 image 11](../assets/16/image-011.png)
-![Mallox 랜섬웨어 분석 보고서 image 12](../assets/16/image-012.png)
+![Mallox 랜섬웨어 분석 보고서 image 10](../assets/mallox/image-010.png)
+![Mallox 랜섬웨어 분석 보고서 image 11](../assets/mallox/image-011.png)
+![Mallox 랜섬웨어 분석 보고서 image 12](../assets/mallox/image-012.png)
 
 - NtQueryObject API 동적 로딩
 
-![Mallox 랜섬웨어 분석 보고서 image 13](../assets/16/image-013.png)
+![Mallox 랜섬웨어 분석 보고서 image 13](../assets/mallox/image-013.png)
 
 - 시스템 종료 차단
 
-![Mallox 랜섬웨어 분석 보고서 image 14](../assets/16/image-014.png)
-![Mallox 랜섬웨어 분석 보고서 image 15](../assets/16/image-015.png)
-![Mallox 랜섬웨어 분석 보고서 image 16](../assets/16/image-016.png)
+![Mallox 랜섬웨어 분석 보고서 image 14](../assets/mallox/image-014.png)
+![Mallox 랜섬웨어 분석 보고서 image 15](../assets/mallox/image-015.png)
+![Mallox 랜섬웨어 분석 보고서 image 16](../assets/mallox/image-016.png)
 
 ---
 
 **암호화 초기화 및 시작**
 
-![Mallox 랜섬웨어 분석 보고서 image 17](../assets/16/image-017.png)
+![Mallox 랜섬웨어 분석 보고서 image 17](../assets/mallox/image-017.png)
 
 - 명령줄 인자 파싱
 
-![Mallox 랜섬웨어 분석 보고서 image 18](../assets/16/image-018.png)
-![Mallox 랜섬웨어 분석 보고서 image 19](../assets/16/image-019.png)
-![Mallox 랜섬웨어 분석 보고서 image 20](../assets/16/image-020.png)
-![Mallox 랜섬웨어 분석 보고서 image 21](../assets/16/image-021.png)
-![Mallox 랜섬웨어 분석 보고서 image 22](../assets/16/image-022.png)
-![Mallox 랜섬웨어 분석 보고서 image 23](../assets/16/image-023.png)
-![Mallox 랜섬웨어 분석 보고서 image 24](../assets/16/image-024.png)
+![Mallox 랜섬웨어 분석 보고서 image 18](../assets/mallox/image-018.png)
+![Mallox 랜섬웨어 분석 보고서 image 19](../assets/mallox/image-019.png)
+![Mallox 랜섬웨어 분석 보고서 image 20](../assets/mallox/image-020.png)
+![Mallox 랜섬웨어 분석 보고서 image 21](../assets/mallox/image-021.png)
+![Mallox 랜섬웨어 분석 보고서 image 22](../assets/mallox/image-022.png)
+![Mallox 랜섬웨어 분석 보고서 image 23](../assets/mallox/image-023.png)
+![Mallox 랜섬웨어 분석 보고서 image 24](../assets/mallox/image-024.png)
 
 |  |  |  |
 | --- | --- | --- |
@@ -291,141 +291,141 @@ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx // 16 bytes Const2:
 
 - 난수 소스 수집 (QPC, ThreadID, PID, TSC)
 
-![Mallox 랜섬웨어 분석 보고서 image 25](../assets/16/image-025.png)
+![Mallox 랜섬웨어 분석 보고서 image 25](../assets/mallox/image-025.png)
 
 - 난수 생성기 초기화 (CryptGenRandom)
 
-![Mallox 랜섬웨어 분석 보고서 image 26](../assets/16/image-026.png)
+![Mallox 랜섬웨어 분석 보고서 image 26](../assets/mallox/image-026.png)
 
 - Mersenne Twister 시드 설정 및 상태 배열 초기화
 
-![Mallox 랜섬웨어 분석 보고서 image 27](../assets/16/image-027.png)
-![Mallox 랜섬웨어 분석 보고서 image 28](../assets/16/image-028.png)
+![Mallox 랜섬웨어 분석 보고서 image 27](../assets/mallox/image-027.png)
+![Mallox 랜섬웨어 분석 보고서 image 28](../assets/mallox/image-028.png)
 
 - 초기 상수 배열 초기화 (X25519 ECDH 2단계 파라미터용)
 
-![Mallox 랜섬웨어 분석 보고서 image 29](../assets/16/image-029.png)
+![Mallox 랜섬웨어 분석 보고서 image 29](../assets/mallox/image-029.png)
 
 - X25519 베이스포인트 및 추가 상수 초기화 (ECDH 키 파생용)
 
-![Mallox 랜섬웨어 분석 보고서 image 30](../assets/16/image-030.png)
+![Mallox 랜섬웨어 분석 보고서 image 30](../assets/mallox/image-030.png)
 
 - 컴퓨터 이름 수집 (ID 생성용)
 
-![Mallox 랜섬웨어 분석 보고서 image 31](../assets/16/image-031.png)
+![Mallox 랜섬웨어 분석 보고서 image 31](../assets/mallox/image-031.png)
 
 - Windows 디렉터리 생성 시간 수집
 
-![Mallox 랜섬웨어 분석 보고서 image 32](../assets/16/image-032.png)
+![Mallox 랜섬웨어 분석 보고서 image 32](../assets/mallox/image-032.png)
 
 - 볼륨 시리얼 번호 수집
 
-![Mallox 랜섬웨어 분석 보고서 image 33](../assets/16/image-033.png)
+![Mallox 랜섬웨어 분석 보고서 image 33](../assets/mallox/image-033.png)
 
 - 시스템 정보 결합
 
-![Mallox 랜섬웨어 분석 보고서 image 34](../assets/16/image-034.png)
+![Mallox 랜섬웨어 분석 보고서 image 34](../assets/mallox/image-034.png)
 
 - CPU ID 수집
 
-![Mallox 랜섬웨어 분석 보고서 image 35](../assets/16/image-035.png)
+![Mallox 랜섬웨어 분석 보고서 image 35](../assets/mallox/image-035.png)
 
 - SHA-256 초기 해시값 설정
 
-![Mallox 랜섬웨어 분석 보고서 image 36](../assets/16/image-036.png)
+![Mallox 랜섬웨어 분석 보고서 image 36](../assets/mallox/image-036.png)
 
 - SHA-256 해시 (시스템 정보)
 
-![Mallox 랜섬웨어 분석 보고서 image 37](../assets/16/image-037.png)
-![Mallox 랜섬웨어 분석 보고서 image 38](../assets/16/image-038.png)
-![Mallox 랜섬웨어 분석 보고서 image 39](../assets/16/image-039.png)
+![Mallox 랜섬웨어 분석 보고서 image 37](../assets/mallox/image-037.png)
+![Mallox 랜섬웨어 분석 보고서 image 38](../assets/mallox/image-038.png)
+![Mallox 랜섬웨어 분석 보고서 image 39](../assets/mallox/image-039.png)
 
 - 개인 키 생성 (32바이트)
 
-![Mallox 랜섬웨어 분석 보고서 image 40](../assets/16/image-040.png)
-![Mallox 랜섬웨어 분석 보고서 image 41](../assets/16/image-041.png)
-![Mallox 랜섬웨어 분석 보고서 image 42](../assets/16/image-042.png)
+![Mallox 랜섬웨어 분석 보고서 image 40](../assets/mallox/image-040.png)
+![Mallox 랜섬웨어 분석 보고서 image 41](../assets/mallox/image-041.png)
+![Mallox 랜섬웨어 분석 보고서 image 42](../assets/mallox/image-042.png)
 
 - X25519 ECDH 3단계 연산 (개인 키, 베이스 포인트)
 
-![Mallox 랜섬웨어 분석 보고서 image 43](../assets/16/image-043.png)
-![Mallox 랜섬웨어 분석 보고서 image 44](../assets/16/image-044.png)
-![Mallox 랜섬웨어 분석 보고서 image 45](../assets/16/image-045.png)
+![Mallox 랜섬웨어 분석 보고서 image 43](../assets/mallox/image-043.png)
+![Mallox 랜섬웨어 분석 보고서 image 44](../assets/mallox/image-044.png)
+![Mallox 랜섬웨어 분석 보고서 image 45](../assets/mallox/image-045.png)
 
 - SHA-256 초기 상수 재설정
 
-![Mallox 랜섬웨어 분석 보고서 image 46](../assets/16/image-046.png)
+![Mallox 랜섬웨어 분석 보고서 image 46](../assets/mallox/image-046.png)
 
 - SHA-256 (ECDH 결과) → 최종 마스터 키 생성 (32바이트)
 
-![Mallox 랜섬웨어 분석 보고서 image 47](../assets/16/image-047.png)
+![Mallox 랜섬웨어 분석 보고서 image 47](../assets/mallox/image-047.png)
 
 - 최종 키 생성
 
-![Mallox 랜섬웨어 분석 보고서 image 48](../assets/16/image-048.png)
+![Mallox 랜섬웨어 분석 보고서 image 48](../assets/mallox/image-048.png)
 
 - 볼륨 열거 및 마운트
 
-![Mallox 랜섬웨어 분석 보고서 image 49](../assets/16/image-049.png)
-![Mallox 랜섬웨어 분석 보고서 image 50](../assets/16/image-050.png)
-![Mallox 랜섬웨어 분석 보고서 image 51](../assets/16/image-051.png)
-![Mallox 랜섬웨어 분석 보고서 image 52](../assets/16/image-052.png)
-![Mallox 랜섬웨어 분석 보고서 image 53](../assets/16/image-053.png)
-![Mallox 랜섬웨어 분석 보고서 image 54](../assets/16/image-054.png)
-![Mallox 랜섬웨어 분석 보고서 image 55](../assets/16/image-055.png)
+![Mallox 랜섬웨어 분석 보고서 image 49](../assets/mallox/image-049.png)
+![Mallox 랜섬웨어 분석 보고서 image 50](../assets/mallox/image-050.png)
+![Mallox 랜섬웨어 분석 보고서 image 51](../assets/mallox/image-051.png)
+![Mallox 랜섬웨어 분석 보고서 image 52](../assets/mallox/image-052.png)
+![Mallox 랜섬웨어 분석 보고서 image 53](../assets/mallox/image-053.png)
+![Mallox 랜섬웨어 분석 보고서 image 54](../assets/mallox/image-054.png)
+![Mallox 랜섬웨어 분석 보고서 image 55](../assets/mallox/image-055.png)
 
 - FindFirstFileExW 지원 여부 테스트
 
-![Mallox 랜섬웨어 분석 보고서 image 56](../assets/16/image-056.png)
+![Mallox 랜섬웨어 분석 보고서 image 56](../assets/mallox/image-056.png)
 
 - 고유 ID 생성 (랜섬노트용)
 
-![Mallox 랜섬웨어 분석 보고서 image 57](../assets/16/image-057.png)
+![Mallox 랜섬웨어 분석 보고서 image 57](../assets/mallox/image-057.png)
 
 ---
 
 **파일 암호화**
 
-![Mallox 랜섬웨어 분석 보고서 image 58](../assets/16/image-058.png)
+![Mallox 랜섬웨어 분석 보고서 image 58](../assets/mallox/image-058.png)
 
 - I/O Completion 포트 생성 (멀티스레드 암호화)
 
-![Mallox 랜섬웨어 분석 보고서 image 59](../assets/16/image-059.png)
+![Mallox 랜섬웨어 분석 보고서 image 59](../assets/mallox/image-059.png)
 
 - 워커 스레드 생성 (파일 암호화 처리)
 
-![Mallox 랜섬웨어 분석 보고서 image 60](../assets/16/image-060.png)
+![Mallox 랜섬웨어 분석 보고서 image 60](../assets/mallox/image-060.png)
 
 - 모든 볼륨 열거
 
-![Mallox 랜섬웨어 분석 보고서 image 61](../assets/16/image-061.png)
+![Mallox 랜섬웨어 분석 보고서 image 61](../assets/mallox/image-061.png)
 
 - 숨겨진 볼륨 마운트 (복구 방지)
 
-![Mallox 랜섬웨어 분석 보고서 image 62](../assets/16/image-062.png)
+![Mallox 랜섬웨어 분석 보고서 image 62](../assets/mallox/image-062.png)
 
 - 모든 논리 드라이브 스캔
 
-![Mallox 랜섬웨어 분석 보고서 image 63](../assets/16/image-063.png)
+![Mallox 랜섬웨어 분석 보고서 image 63](../assets/mallox/image-063.png)
 
 ---
 
 **드라이브별 암호화 스레드 생성**
 
-![Mallox 랜섬웨어 분석 보고서 image 64](../assets/16/image-064.png)
+![Mallox 랜섬웨어 분석 보고서 image 64](../assets/mallox/image-064.png)
 
 - 디렉터리 재귀 탐색 및 암호화 대상 큐 추가
 
-![Mallox 랜섬웨어 분석 보고서 image 65](../assets/16/image-065.png)
+![Mallox 랜섬웨어 분석 보고서 image 65](../assets/mallox/image-065.png)
 
 - 드라이브 타입 확인 (로컬/네트워크)
 
-![Mallox 랜섬웨어 분석 보고서 image 66](../assets/16/image-066.png)
+![Mallox 랜섬웨어 분석 보고서 image 66](../assets/mallox/image-066.png)
 
 - 제외 디렉터리 검사
 
-![Mallox 랜섬웨어 분석 보고서 image 67](../assets/16/image-067.png)
-![Mallox 랜섬웨어 분석 보고서 image 68](../assets/16/image-068.png)
+![Mallox 랜섬웨어 분석 보고서 image 67](../assets/mallox/image-067.png)
+![Mallox 랜섬웨어 분석 보고서 image 68](../assets/mallox/image-068.png)
 
 ```
 제외 디렉터리 목록
@@ -441,8 +441,8 @@ Microsoft Analysis Services, Windows Portable Devices, Windows Photo Viewer, Win
 
 - 화이트리스트 확장자 검사
 
-![Mallox 랜섬웨어 분석 보고서 image 69](../assets/16/image-069.png)
-![Mallox 랜섬웨어 분석 보고서 image 70](../assets/16/image-070.png)
+![Mallox 랜섬웨어 분석 보고서 image 69](../assets/mallox/image-069.png)
+![Mallox 랜섬웨어 분석 보고서 image 70](../assets/mallox/image-070.png)
 
 ```
 암호화 대상 확장자 목록
@@ -456,8 +456,8 @@ Microsoft Analysis Services, Windows Portable Devices, Windows Photo Viewer, Win
 
 - 블랙리스트 파일명 검사
 
-![Mallox 랜섬웨어 분석 보고서 image 71](../assets/16/image-071.png)
-![Mallox 랜섬웨어 분석 보고서 image 72](../assets/16/image-072.png)
+![Mallox 랜섬웨어 분석 보고서 image 71](../assets/mallox/image-071.png)
+![Mallox 랜섬웨어 분석 보고서 image 72](../assets/mallox/image-072.png)
 
 ```
 제외 파일 목록
@@ -468,72 +468,72 @@ ntuser.dat.log, bootsect.bak, boot.ini, autorun.inf, debugLog.txt, TargetInfo.tx
 
 - 암호화 작업 큐에 추가
 
-![Mallox 랜섬웨어 분석 보고서 image 73](../assets/16/image-073.png)
+![Mallox 랜섬웨어 분석 보고서 image 73](../assets/mallox/image-073.png)
 
 - 랜섬노트 생성
 
-![Mallox 랜섬웨어 분석 보고서 image 74](../assets/16/image-074.png)
+![Mallox 랜섬웨어 분석 보고서 image 74](../assets/mallox/image-074.png)
 
 ---
 
 - 암호화 작업 큐 추가
 
-![Mallox 랜섬웨어 분석 보고서 image 75](../assets/16/image-075.png)
+![Mallox 랜섬웨어 분석 보고서 image 75](../assets/mallox/image-075.png)
 
 ---
 
 - 랜섬노트 생성
 
-![Mallox 랜섬웨어 분석 보고서 image 76](../assets/16/image-076.png)
-![Mallox 랜섬웨어 분석 보고서 image 77](../assets/16/image-077.png)
+![Mallox 랜섬웨어 분석 보고서 image 76](../assets/mallox/image-076.png)
+![Mallox 랜섬웨어 분석 보고서 image 77](../assets/mallox/image-077.png)
 
 - 마스터 키 메모리 삭제
 
-![Mallox 랜섬웨어 분석 보고서 image 78](../assets/16/image-078.png)
+![Mallox 랜섬웨어 분석 보고서 image 78](../assets/mallox/image-078.png)
 
 - 네트워크 공유 스레드 강제 종료
 
-![Mallox 랜섬웨어 분석 보고서 image 79](../assets/16/image-079.png)
+![Mallox 랜섬웨어 분석 보고서 image 79](../assets/mallox/image-079.png)
 
 ---
 
 - 감염 정보 수집 (HDD 사용 용량, 시스템 정보) 및 C2 전송 후, 로컬 백업
 
-![Mallox 랜섬웨어 분석 보고서 image 80](../assets/16/image-080.png)
-![Mallox 랜섬웨어 분석 보고서 image 81](../assets/16/image-081.png)
-![Mallox 랜섬웨어 분석 보고서 image 82](../assets/16/image-082.png)
-![Mallox 랜섬웨어 분석 보고서 image 83](../assets/16/image-083.png)
-![Mallox 랜섬웨어 분석 보고서 image 84](../assets/16/image-084.png)
+![Mallox 랜섬웨어 분석 보고서 image 80](../assets/mallox/image-080.png)
+![Mallox 랜섬웨어 분석 보고서 image 81](../assets/mallox/image-081.png)
+![Mallox 랜섬웨어 분석 보고서 image 82](../assets/mallox/image-082.png)
+![Mallox 랜섬웨어 분석 보고서 image 83](../assets/mallox/image-083.png)
+![Mallox 랜섬웨어 분석 보고서 image 84](../assets/mallox/image-084.png)
 
 - Http Request 함수
 
-![Mallox 랜섬웨어 분석 보고서 image 85](../assets/16/image-085.png)
+![Mallox 랜섬웨어 분석 보고서 image 85](../assets/mallox/image-085.png)
 
 ---
 
 - 파일/디렉터리 존재 여부 확인
 
-![Mallox 랜섬웨어 분석 보고서 image 86](../assets/16/image-086.png)
+![Mallox 랜섬웨어 분석 보고서 image 86](../assets/mallox/image-086.png)
 
 - 관리자 권한 체크
 
-![Mallox 랜섬웨어 분석 보고서 image 87](../assets/16/image-087.png)
+![Mallox 랜섬웨어 분석 보고서 image 87](../assets/mallox/image-087.png)
 
 - 명령줄 재구성 (UAC 재실행 준비)
 
-![Mallox 랜섬웨어 분석 보고서 image 88](../assets/16/image-088.png)
+![Mallox 랜섬웨어 분석 보고서 image 88](../assets/mallox/image-088.png)
 
 - UAC 재실행 (권한 없을 경우)
 
-![Mallox 랜섬웨어 분석 보고서 image 89](../assets/16/image-089.png)
+![Mallox 랜섬웨어 분석 보고서 image 89](../assets/mallox/image-089.png)
 
 - 에러 메시지 (”File not found OR Invalid argument”)
 
-![Mallox 랜섬웨어 분석 보고서 image 90](../assets/16/image-090.png)
+![Mallox 랜섬웨어 분석 보고서 image 90](../assets/mallox/image-090.png)
 
 - 잘못된 인자 팝업으로 표시
 
-![Mallox 랜섬웨어 분석 보고서 image 91](../assets/16/image-091.png)
+![Mallox 랜섬웨어 분석 보고서 image 91](../assets/mallox/image-091.png)
 
 ### **5. 복호화 기술 분석 (Decryption Strategy)**
 
