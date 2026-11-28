@@ -1,7 +1,5 @@
 # WannaCry 랜섬웨어 분석 보고서
 
-원문: https://mzcompany.tistory.com/8
-
 ### **1. 개요 (Overview)**
 
 ---

@@ -1,7 +1,5 @@
 # Beast 랜섬웨어 암호 및 복호화 기술 분석 보고서
 
-원문: https://mzcompany.tistory.com/3
-
 ### **1. 랜섬웨어 개요**
 
 - Beast는 2022년 3월에 등장한 Monster랜섬웨어에서 진화한 RaaS의 일종으로 2025년 2월 Monster의 후속 그룹으로 공식 등장했다.
