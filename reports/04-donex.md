@@ -305,7 +305,6 @@ WinExec를 이용해 taskkill 명령을 실행한다. 현재 실행 중인 cmd.e
 
 ![DoNex 랜섬웨어 분석 보고서 image 31](../assets/04/image-031.png)
 
-### 
 
 ### **5. 복호화 기술 분석 (Decryption Strategy)**
 
@@ -388,8 +387,6 @@ def detect_extension(header: bytes) -> str:
             return ext # 매칭 성공 (복구 완료)
     return ".bin"
 ```
-
-### 
 
 ### **6. 요약 및 결론 (Conclusion)**
 

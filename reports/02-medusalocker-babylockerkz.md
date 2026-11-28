@@ -16,8 +16,6 @@
 - **고도화된 기법:** 탐지 회피를 위해 **안전 모드(Safe Mode) 강제 재부팅** 기법을 사용하며, 레지스트리 키(PAIDMEMES)를 활용해 공격 지속성을 유지하는 치밀함을 보인다.
 - **복구 가능성:** 키 생성에 사용되는 난수(CSPRNG) 객체가 **메모리에 평문으로 잔존**하는 취약점을 발견하였다. 이를 통해 감염 직후 메모리 덤프를 확보할 경우 **데이터의 100% 복구가 가능함**을 입증하고 자체 복호화 도구(PoC)를 개발하였다.
 
-### 
-
 ### **2. 식별 정보 (Identification)**
 
 ---
@@ -30,8 +28,6 @@
 - **Extension:** .danger17 (※ 변종에 따라 .lock, .readinstruction, .babyk 등 다양)
 - **Ransom Note:** HOW\_TO\_RECOVER\_DATA.html
 - **Target:** Windows Server (x86/x64) - RDP 활성화 및 취약 계정 시스템
-
-### 
 
 ### **3. 분석 환경 및 도구 (Tools)**
 
