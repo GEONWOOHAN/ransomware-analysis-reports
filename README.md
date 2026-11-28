@@ -1,4 +1,6 @@
-| 랜섬웨어 분석 보고서 |
+# 랜섬웨어 분석 보고서
+
+| 패밀리 |
 | --- |
 | [Akira](reports/13-akira.md) |
 | [Babuk](reports/05-babuk.md) |
